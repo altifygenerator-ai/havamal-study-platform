@@ -8,7 +8,7 @@ import { EditionTabs } from "@/components/edition-tabs";
 import { JsonLd } from "@/components/json-ld";
 import { StudyActions } from "@/components/study-actions";
 import { getCompleteCorpus, getCompletePassage } from "@/lib/complete-corpus";
-import { getAllPassages } from "@/lib/data";
+import { getAllPassages, themeRegistry } from "@/lib/data";
 import {
   absoluteUrl,
   breadcrumbJsonLd,
@@ -257,11 +257,15 @@ export default async function Page({
             </dd>
             <dt>Themes</dt>
             <dd className="theme-tags">
-              {passage.themes.map((theme) => (
-                <Link className="theme-tag" href={`/themes/${theme}`} key={theme}>
-                  {theme}
-                </Link>
-              ))}
+              {passage.themes.map((theme) => {
+                const label =
+                  themeRegistry.find((item) => item.slug === theme)?.title ?? theme;
+                return (
+                  <Link className="theme-tag" href={`/themes/${theme}`} key={theme}>
+                    {label}
+                  </Link>
+                );
+              })}
             </dd>
             <dt>Actions</dt>
             <dd>
