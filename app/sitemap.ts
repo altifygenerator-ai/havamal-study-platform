@@ -10,7 +10,7 @@ export const revalidate = 86_400;
 // Google ignores sitemap priority and changeFrequency.  Keep lastModified tied
 // to a real content release instead of replacing it with the current time on
 // every request.
-const CONTENT_RELEASE = new Date("2026-09-24T00:00:00.000Z");
+const CONTENT_RELEASE = new Date("2026-12-09T00:00:00.000Z");
 
 const CORE_ROUTES = [
   "/",
@@ -39,10 +39,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const passageSlugs = new Set(passages.map((passage) => passage.slug));
   const themeSlugs = new Set(passages.flatMap((passage) => passage.themes));
-  const editionSlugs = new Set(
-    passages.flatMap((passage) => passage.editions.map(({ edition }) => edition.slug)),
-  );
-
   const entries: MetadataRoute.Sitemap = [
     ...CORE_ROUTES.map((path) => ({
       url: absoluteUrl(path),
@@ -61,9 +57,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...editionRegistry
       .filter(
         (edition) =>
-          (edition.enabled &&
-            edition.fullTextDisplayAllowed &&
-            editionSlugs.has(edition.slug)) ||
+          edition.enabled ||
           edition.licenseStatus === "permission_required",
       )
       .map((edition) => ({
