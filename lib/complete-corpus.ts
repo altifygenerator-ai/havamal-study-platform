@@ -184,19 +184,19 @@ function sectionForAnchor(number: number) {
 function themesFor(lines: string[]) {
   const text = lines.join(" ").toLowerCase();
   const map: Array<[string, RegExp]> = [
-    ["hospitality", /guest|host|feast|food|clothes|clothing|door|house|shelter|welcome/],
-    ["watchfulness", /watch|wary|cautious|beware|foe|danger|look|heed/],
-    ["friendship", /friend|trust|companion|fellow|gift/],
-    ["speech", /speech|speak|word|tongue|silent|silence|listen|boast/],
-    ["wisdom", /wise|wisdom|wit|knowledge|counsel|learn|understanding/],
-    ["drink", /drink|drunk|ale|beer|mead|cup/],
-    ["reputation", /fame|renown|praise|name|reputation|memory/],
-    ["life-and-death", /die|death|dead|corpse|pyre|grave|sick|life/],
-    ["runes", /rune/],
-    ["travel", /wander|road|journey|farer|ship|travel|mountain|firth/],
-    ["generosity", /give|gift|generous|liberal|giver/],
-    ["wealth", /wealth|gold|rich|riches|poor|poverty|property|cattle/],
-    ["kinship", /kin|kinsman|brother|sister|son|daughter|child|children|father|mother/],
+    ["hospitality", /\b(guest|guests|host|hosts|feast|food|clothes?|clothing|doorways?|house|hall|shelter|welcome|welcoming)\b/],
+    ["watchfulness", /\b(watch|watches|watchful|wary|cautious|beware|foe|foes|danger|heed|guard)\b/],
+    ["friendship", /\b(friend|friends|friendship|trust|trusted|companion|companions|fellow|fellows|loyal|loyalty)\b/],
+    ["speech", /\b(speech|speak|speaks|speaking|word|words|tongue|silent|silence|listen|listens|boast|boasting)\b/],
+    ["wisdom", /\b(wise|wisdom|wit|wits|knowledge|counsel|learn|learning|understanding|sage)\b/],
+    ["drink", /\b(drink|drinks|drunk|ale|beer|mead|cup|cups)\b/],
+    ["reputation", /\b(fame|renown|praise|reputation|memory|honour|honor|deed|deeds)\b/],
+    ["life-and-death", /\b(die|dies|died|death|dead|corpse|pyre|grave|sick|sickness|alive|living)\b/],
+    ["runes", /\b(rune|runes|runic)\b/],
+    ["travel", /\b(wander|wanders|wanderer|road|roads|journey|journeys|farer|ship|ships|travel|travels|mountain|mountains|firth)\b/],
+    ["generosity", /\b(give|gives|giving|gift|gifts|generous|liberal|giver|givers)\b/],
+    ["wealth", /\b(wealth|gold|silver|rich|riches|poor|poverty|property|cattle)\b/],
+    ["kinship", /\b(kin|kinsman|kinsmen|kindred|brother|brothers|sister|sisters|son|sons|daughter|daughters|child|children|father|mother)\b/],
   ];
   return map.filter(([, pattern]) => pattern.test(text)).map(([slug]) => slug);
 }
@@ -549,6 +549,10 @@ const reviewedAlignmentLookup = new Map(
   ]),
 );
 
+function reviewedAlignmentCoverage(editionSlug: string) {
+  return reviewedAlignmentLookup.get(editionSlug)?.size ?? 0;
+}
+
 function reviewedAlignmentForEdition(editionSlug: string, number: number) {
   const row = reviewedAlignmentLookup.get(editionSlug)?.get(number);
   if (!row) return null;
@@ -707,7 +711,16 @@ function combineSourceFiles(sourceFiles: SourceFile[]) {
           themes: [],
           editions: [],
         };
-        current.themes = [...new Set([...current.themes, ...passage.themes])];
+        // Keep themes anchored to one edition instead of unioning keyword matches
+        // across every translation. This prevents theme pages from becoming so broad
+        // that they stop being useful. Prefer Bellows when it is available; otherwise
+        // keep the first reliable edition that created the canonical passage.
+        if (
+          file.edition.slug === reviewedAlignmentData.anchorEdition ||
+          current.themes.length === 0
+        ) {
+          current.themes = [...passage.themes];
+        }
         const existingIndex = current.editions.findIndex(
           ({ edition }) => edition.slug === file.edition.slug,
         );
@@ -797,21 +810,41 @@ async function loadCorpusFresh(): Promise<CompleteCorpusResult> {
     }
   }
 
-  if (anchorRecords.length < 150) {
-    sourceFileCache = new Map(loaded);
-    return {
-      passages: getAllPassages(),
-      statuses,
-      generatedAt: new Date().toISOString(),
-    };
-  }
-
-  const targets = manifests.filter(
+  const hasFullAnchor = anchorRecords.length >= 150;
+  const candidateTargets = manifests.filter(
     (manifest) =>
       manifest.parser !== "none" &&
       manifest.editionSlug !== "bellows-1923" &&
       manifest.editionSlug !== "crawford-permission-pending",
   );
+
+  // If the remote Bellows source is temporarily unavailable, do not collapse
+  // the whole archive to the 24 bundled sample. Editions with a complete
+  // reviewed structural map can still populate the canonical 165-passsage
+  // archive safely. Editions that depend on text-similarity alignment are
+  // skipped until the full anchor is available again.
+  const targets = candidateTargets.filter((manifest) => {
+    if (hasFullAnchor) return true;
+    const expected = manifest.expectedStanzaCount ?? 0;
+    const reviewed = reviewedAlignmentCoverage(manifest.editionSlug);
+    return expected > 0 && reviewed >= Math.floor(expected * 0.95);
+  });
+
+  if (!hasFullAnchor) {
+    for (const manifest of candidateTargets) {
+      if (targets.includes(manifest)) continue;
+      const edition = editions.find((entry) => entry.slug === manifest.editionSlug);
+      if (!edition) continue;
+      statuses.push({
+        editionSlug: edition.slug,
+        label: edition.translator ?? edition.editionTitle,
+        state: "unavailable",
+        stanzaCount: 0,
+        message:
+          "Temporarily withheld because the full comparison anchor is unavailable and this edition does not have a complete reviewed structural map.",
+      });
+    }
+  }
   const results = await Promise.allSettled(
     targets.map(async (manifest) => {
       const edition = editions.find((entry) => entry.slug === manifest.editionSlug);
@@ -876,8 +909,9 @@ async function loadCorpusFresh(): Promise<CompleteCorpusResult> {
   });
 
   sourceFileCache = new Map(loaded);
+  const combined = combineSourceFiles([...loaded.values()]);
   return {
-    passages: combineSourceFiles([...loaded.values()]),
+    passages: combined.length >= 150 ? combined : getAllPassages(),
     statuses,
     generatedAt: new Date().toISOString(),
   };
