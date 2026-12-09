@@ -9,6 +9,7 @@ import {
   useState,
 } from "react";
 import { useRouter } from "next/navigation";
+import { track } from "@vercel/analytics";
 import type { SearchSuggestion } from "@/lib/corpus-search";
 
 export function SearchBox({
@@ -74,6 +75,10 @@ export function SearchBox({
   }, []);
 
   function goToSuggestion(suggestion: SearchSuggestion) {
+    track("Search suggestion opened", {
+      surface: compact ? "header" : "page",
+      type: suggestion.type,
+    });
     setOpen(false);
     setActiveIndex(-1);
     router.push(suggestion.href);
@@ -87,6 +92,10 @@ export function SearchBox({
       goToSuggestion(suggestions[activeIndex]);
       return;
     }
+    track("Archive search", {
+      surface: compact ? "header" : "page",
+      queryLength: trimmed.length,
+    });
     setOpen(false);
     router.push(`/search?q=${encodeURIComponent(trimmed)}`);
   }
