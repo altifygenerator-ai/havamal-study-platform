@@ -1198,6 +1198,57 @@ textarea:disabled {
   border-bottom: 1px solid var(--leather);
 }
 
+.compare-controls input {
+  width: 100%;
+  padding: 0.72rem;
+}
+
+.compare-passage-matches {
+  display: grid;
+  gap: 1px;
+  margin: 0.45rem 0 1rem;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+.compare-passage-matches button {
+  display: grid;
+  gap: 0.22rem;
+  width: 100%;
+  padding: 0.7rem 0.75rem;
+  color: var(--ink);
+  text-align: left;
+  background: var(--vellum-pale);
+  border: 0;
+}
+
+.compare-passage-matches button:hover,
+.compare-passage-matches button:focus-visible {
+  background: rgba(238, 227, 203, 0.92);
+}
+
+.compare-passage-matches strong {
+  color: var(--rubric);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.compare-passage-matches span {
+  overflow: hidden;
+  font-family: var(--display-font);
+  font-size: 0.92rem;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-passage-matches .muted {
+  padding: 0.65rem 0.75rem;
+  margin: 0;
+  background: var(--vellum-pale);
+}
+
 .compare-controls fieldset {
   padding: 1rem 0 0;
   margin: 1rem 0 0;
