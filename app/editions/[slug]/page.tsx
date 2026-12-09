@@ -166,6 +166,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <Link href="/translations">Compare the translations available in the archive →</Link>
           </p>
         </div>
+      ) : edition.enabled && edition.fullTextDisplayAllowed ? (
+        <div className="manuscript-note">
+          <h2>Text temporarily unavailable</h2>
+          <p>
+            This edition is registered for reading in the archive, but its source text
+            did not load in the current corpus build. The archive does not substitute a
+            different edition or an uncertain transcription when that happens.
+          </p>
+          <p>
+            <a href={edition.sourceLocation}>Open the registered source →</a>
+          </p>
+          <p>
+            <Link href="/translations">Choose another available translation →</Link>
+          </p>
+        </div>
       ) : (
         <div className="empty-state">The full text of this edition is not available here.</div>
       )}
