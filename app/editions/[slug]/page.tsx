@@ -44,9 +44,10 @@ export async function generateMetadata({
       ? `Bibliographic information for ${name}’s ${edition.publicationYear} Hávamál edition, with publication and source details. Copyrighted text is not reproduced here.`
       : `Read about ${name}’s ${edition.publicationYear} Hávamál edition, including publication details, source information, license terms, and ${stanzaCount || "available"} stanzas.`,
     path: `/editions/${slug}`,
-    index:
-      (edition.enabled && edition.fullTextDisplayAllowed && stanzaCount > 0) ||
-      metadataOnly,
+    // The bibliographic page remains useful and stable even if a registered
+    // source is temporarily unavailable. Avoid flipping noindex on transient
+    // source failures.
+    index: true,
   });
 }
 
@@ -115,7 +116,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <dt>License</dt>
             <dd>{edition.licenseName}</dd>
             <dt>Read online</dt>
-            <dd>{availability(edition.fullTextDisplayAllowed, "Available", "Unavailable")}</dd>
+            <dd>
+              {passages.length
+                ? `Available · ${passages.length} stanzas`
+                : edition.licenseStatus === "permission_required"
+                  ? "Not reproduced"
+                  : edition.enabled && edition.fullTextDisplayAllowed
+                    ? "Temporarily unavailable"
+                    : "Unavailable"}
+            </dd>
             <dt>Noncommercial reuse</dt>
             <dd>{availability(edition.noncommercialReuseAllowed, "Permitted", "Not confirmed")}</dd>
             <dt>Commercial reuse</dt>
