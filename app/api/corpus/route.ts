@@ -9,7 +9,10 @@ export async function GET(request: Request) {
   try {
     const corpus = await getCompleteCorpus({ force });
     return NextResponse.json(corpus, {
-      headers: { "Cache-Control": "public, max-age=300, stale-while-revalidate=43200" },
+      headers: {
+        "Cache-Control":
+          "public, max-age=300, s-maxage=21600, stale-while-revalidate=86400, stale-if-error=604800",
+      },
     });
   } catch (error) {
     return NextResponse.json(
