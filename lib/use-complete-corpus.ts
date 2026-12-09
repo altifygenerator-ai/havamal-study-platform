@@ -24,6 +24,13 @@ export function useCompleteCorpus(initialPassages: CanonicalPassage[]) {
   );
 
   useEffect(() => {
+    if (hasServerCorpus) {
+      setPassages(initialPassages);
+      setState("ready");
+      setMessage("");
+      return;
+    }
+
     const controller = new AbortController();
     fetch("/api/corpus", { signal: controller.signal })
       .then(async (response) => {
@@ -51,7 +58,7 @@ export function useCompleteCorpus(initialPassages: CanonicalPassage[]) {
         setMessage("Some editions are temporarily unavailable.");
       });
     return () => controller.abort();
-  }, [hasServerCorpus]);
+  }, [hasServerCorpus, initialPassages]);
 
   return { passages, statuses, state, message };
 }
