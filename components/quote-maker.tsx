@@ -88,6 +88,11 @@ export function QuoteMaker({
     const next = allPassages.find((item) => item.slug === value);
     setEditionSlug(next?.editions[0]?.edition.slug ?? "");
     setSelectedLines([]);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("passage", value);
+      window.history.replaceState(window.history.state, "", url);
+    }
   }
 
   function toggleLine(index: number) {
