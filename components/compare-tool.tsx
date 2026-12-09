@@ -70,6 +70,16 @@ export function CompareTool({
   const visible = current?.editions.filter(({ edition }) => selected.includes(edition.slug)) ?? [];
   const oldNorseAvailable = visible.some(({ passage }) => passage.old_norse_lines?.length);
 
+  function choosePassage(value: string) {
+    setSlug(value);
+    setShowOldNorse(false);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("passage", value);
+      window.history.replaceState(window.history.state, "", url);
+    }
+  }
+
   function toggle(value: string) {
     setSelected((items) =>
       items.includes(value)
@@ -103,9 +113,8 @@ export function CompareTool({
                     type="button"
                     key={passage.slug}
                     onClick={() => {
-                      setSlug(passage.slug);
+                      choosePassage(passage.slug);
                       setPassageQuery("");
-                      setShowOldNorse(false);
                     }}
                   >
                     <strong>{passage.internalReference}</strong>
@@ -125,10 +134,7 @@ export function CompareTool({
           Passage
           <select
             value={slug}
-            onChange={(event) => {
-              setSlug(event.target.value);
-              setShowOldNorse(false);
-            }}
+            onChange={(event) => choosePassage(event.target.value)}
           >
             {allPassages.map((passage) => (
               <option key={passage.slug} value={passage.slug}>
