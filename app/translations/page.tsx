@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { editionRegistry } from "@/lib/data";
+import { getCompleteCorpus, getCompleteEditionSource } from "@/lib/complete-corpus";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -26,14 +27,30 @@ const readingNotes: Record<string, string> = {
     "A modern copyrighted English translation. The archive provides bibliographic information and an official source link but does not reproduce the text.",
 };
 
-function availabilityText(slug: string) {
-  const edition = editionRegistry.find((item) => item.slug === slug);
-  if (!edition) return "";
-  if (edition.fullTextDisplayAllowed && edition.enabled) return "Read in the archive";
+function availabilityText(
+  edition: (typeof editionRegistry)[number],
+  stanzaCount: number,
+) {
+  if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas`;
+  if (edition.licenseStatus === "permission_required") return "Edition information";
+  if (edition.enabled && edition.fullTextDisplayAllowed) return "Text temporarily unavailable";
   return "Edition information";
 }
 
-export default function Page() {
+export const revalidate = 43_200;
+
+export default async function Page() {
+  await getCompleteCorpus();
+  const sources = await Promise.all(
+    editionRegistry.map((edition) => getCompleteEditionSource(edition.slug)),
+  );
+  const stanzaCounts = new Map(
+    editionRegistry.map((edition, index) => [
+      edition.slug,
+      sources[index]?.passages.length ?? 0,
+    ]),
+  );
+
   return (
     <div className="page-shell">
       <header className="page-heading">
@@ -67,7 +84,8 @@ export default function Page() {
           return (
             <article className="flat-card" key={edition.slug}>
               <div className="section-kicker">
-                {edition.publicationYear} · {availabilityText(edition.slug)}
+                {edition.publicationYear} ·{" "}
+                {availabilityText(edition, stanzaCounts.get(edition.slug) ?? 0)}
               </div>
               <h2>{name}</h2>
               <p>
