@@ -5,6 +5,7 @@ import type { CanonicalPassage } from "@/lib/types";
 import { PassageText } from "@/components/passage-text";
 import { useCompleteCorpus } from "@/lib/use-complete-corpus";
 import { normalizeSearchText } from "@/lib/normalize";
+import { track } from "@vercel/analytics";
 
 export function CompareTool({
   passages,
@@ -70,7 +71,8 @@ export function CompareTool({
   const visible = current?.editions.filter(({ edition }) => selected.includes(edition.slug)) ?? [];
   const oldNorseAvailable = visible.some(({ passage }) => passage.old_norse_lines?.length);
 
-  function choosePassage(value: string) {
+  function choosePassage(value: string, source: "finder" | "select" = "select") {
+    track("Compare passage selected", { passage: value, source });
     setSlug(value);
     setShowOldNorse(false);
     if (typeof window !== "undefined") {
@@ -81,12 +83,14 @@ export function CompareTool({
   }
 
   function toggle(value: string) {
+    const removing = selected.includes(value);
+    if (!removing && selected.length >= 4) return;
+    track("Compare translation toggled", {
+      edition: value,
+      action: removing ? "remove" : "add",
+    });
     setSelected((items) =>
-      items.includes(value)
-        ? items.filter((item) => item !== value)
-        : items.length >= 4
-          ? items
-          : [...items, value],
+      removing ? items.filter((item) => item !== value) : [...items, value],
     );
   }
 
@@ -113,7 +117,7 @@ export function CompareTool({
                     type="button"
                     key={passage.slug}
                     onClick={() => {
-                      choosePassage(passage.slug);
+                      choosePassage(passage.slug, "finder");
                       setPassageQuery("");
                     }}
                   >
