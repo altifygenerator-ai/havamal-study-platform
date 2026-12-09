@@ -28,6 +28,12 @@ export default async function Page() {
         <h1>Study by theme</h1>
         <p>Follow recurring ideas through passages that speak to one another.</p>
       </header>
+      <section className="manuscript-note">
+        <p>
+          These themes are reading aids, not divisions found in the manuscript. A passage
+          may appear under more than one theme when it speaks to several recurring ideas.
+        </p>
+      </section>
       <div className="card-list">
         {themeRegistry.map((theme) => (
           <article className="flat-card" key={theme.slug}>
