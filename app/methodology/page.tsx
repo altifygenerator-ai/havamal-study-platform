@@ -34,6 +34,14 @@ export default function Page() {
         or silently alter it to resemble another.
       </p>
 
+      <h2>Verification and alignment are separate</h2>
+      <p>
+        A digital transcription can be confidently matched to the corresponding passage
+        in another edition without that transcription having been checked line by line
+        against a printed scan by this archive. The sources page states the current
+        verification status separately from the alignment used for comparison.
+      </p>
+
       <h2>Comparing stanzas</h2>
       <p>
         Related passages are placed together even when their printed numbers differ. When

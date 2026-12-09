@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { CanonicalPassage } from "@/lib/types";
 import { PassageText } from "@/components/passage-text";
 import { useCompleteCorpus } from "@/lib/use-complete-corpus";
+import { normalizeSearchText } from "@/lib/normalize";
 
 export function CompareTool({
   passages,
@@ -29,6 +30,30 @@ export function CompareTool({
   const current = useMemo(() => allPassages.find((passage) => passage.slug === slug), [allPassages, slug]);
   const [selected, setSelected] = useState<string[]>([]);
   const [showOldNorse, setShowOldNorse] = useState(false);
+  const [passageQuery, setPassageQuery] = useState("");
+
+  const passageMatches = useMemo(() => {
+    const query = normalizeSearchText(passageQuery);
+    if (query.length < 2) return [];
+
+    return allPassages
+      .filter((passage) =>
+        normalizeSearchText(
+          [
+            passage.internalReference,
+            passage.section,
+            ...passage.editions.flatMap(({ edition, passage: editionPassage }) => [
+              edition.translator ?? "",
+              edition.editor ?? "",
+              editionPassage.source_stanza_number,
+              ...editionPassage.text_lines,
+              ...(editionPassage.old_norse_lines ?? []),
+            ]),
+          ].join(" "),
+        ).includes(query),
+      )
+      .slice(0, 6);
+  }, [allPassages, passageQuery]);
 
   useEffect(() => {
     if (!current) {
@@ -58,6 +83,44 @@ export function CompareTool({
   return (
     <div className="compare-tool">
       <aside className="compare-controls">
+        <label>
+          Find a passage
+          <input
+            value={passageQuery}
+            onChange={(event) => setPassageQuery(event.target.value)}
+            placeholder="phrase, stanza number, or translator"
+            autoComplete="off"
+          />
+        </label>
+
+        {passageQuery.trim().length >= 2 ? (
+          <div className="compare-passage-matches" aria-label="Matching passages">
+            {passageMatches.length ? (
+              passageMatches.map((passage) => {
+                const primary = passage.editions[0];
+                return (
+                  <button
+                    type="button"
+                    key={passage.slug}
+                    onClick={() => {
+                      setSlug(passage.slug);
+                      setPassageQuery("");
+                      setShowOldNorse(false);
+                    }}
+                  >
+                    <strong>{passage.internalReference}</strong>
+                    <span>
+                      {primary?.passage.text_lines[0] ?? passage.section}
+                    </span>
+                  </button>
+                );
+              })
+            ) : (
+              <p className="muted">No matching passage.</p>
+            )}
+          </div>
+        ) : null}
+
         <label>
           Passage
           <select

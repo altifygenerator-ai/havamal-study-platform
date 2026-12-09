@@ -152,13 +152,14 @@ export default async function Page({
       <header className="page-heading">
         <div>
           <div className="section-kicker">Hávamál · {passage.section}</div>
-          <h1>
-            {translator} stanza {stanzaNumber}
-          </h1>
+          <h1>Hávamál stanza {stanzaNumber}</h1>
         </div>
-        {passage.editions.length > 1 ? (
-          <p>{passage.editions.length} translations are aligned to this passage.</p>
-        ) : null}
+        <p>
+          {translator} · {primary.edition.publicationYear}
+          {passage.editions.length > 1
+            ? ` · ${passage.editions.length} aligned translations`
+            : ""}
+        </p>
       </header>
 
       <div className="stanza-layout">
