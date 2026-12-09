@@ -142,7 +142,10 @@ export function getSearchSuggestions(
   }
 
   for (const edition of editions) {
-    if (!edition.enabled || !edition.fullTextDisplayAllowed) continue;
+    const canReadText = edition.enabled && edition.fullTextDisplayAllowed;
+    const metadataOnly = edition.licenseStatus === "permission_required";
+    if (!canReadText && !metadataOnly) continue;
+
     const person = edition.translator ?? edition.editor ?? edition.editionTitle;
     const haystack = normalizeSearchText(
       `${person} ${edition.editionTitle} ${edition.publicationYear} ${edition.slug}`,
@@ -152,7 +155,9 @@ export function getSearchSuggestions(
         id: `edition-${edition.slug}`,
         type: "edition",
         label: person,
-        meta: `${edition.editionTitle}, ${edition.publicationYear}`,
+        meta: metadataOnly
+          ? `${edition.editionTitle}, ${edition.publicationYear} · edition information`
+          : `${edition.editionTitle}, ${edition.publicationYear}`,
         href: `/editions/${edition.slug}`,
       });
     }
