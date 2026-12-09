@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 const navItems = [
   ["/havamal", "Texts"],
-  ["/editions", "Editions"],
+  ["/translations", "Translations"],
   ["/themes", "Themes"],
   ["/compare", "Compare"],
   ["/study", "Study"],
@@ -15,8 +15,13 @@ const navItems = [
 
 function isCurrent(pathname: string, href: string) {
   if (href === "/havamal") return pathname === href || pathname.startsWith("/havamal/");
-  if (href === "/editions") {
-    return pathname === href || pathname.startsWith("/editions/") || pathname.startsWith("/translators/");
+  if (href === "/translations") {
+    return (
+      pathname === href ||
+      pathname.startsWith("/translations/") ||
+      pathname === "/editions" ||
+      pathname.startsWith("/editions/")
+    );
   }
   if (href === "/study") return pathname === href || pathname.startsWith("/study/");
   if (href === "/discuss") return pathname === href || pathname.startsWith("/discuss/");
