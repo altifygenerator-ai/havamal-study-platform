@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "About the Hávamál Archive",
@@ -26,6 +27,19 @@ export default function Page() {
         The archive does not offer a new translation or a single approved interpretation.
         Its purpose is to keep the texts visible and give readers room to study them
         carefully.
+      </p>
+
+      <h2>How the archive is maintained</h2>
+      <p>
+        Texts are tied to named editions and traceable sources. Edition wording and printed
+        stanza numbers are kept separate from the archive’s cross-edition alignment, and
+        uncertain matches are not presented as equivalents. Corrections are checked against
+        the cited source before the public text is changed.
+      </p>
+      <p>
+        <Link href="/sources">Review the sources</Link>,{" "}
+        <Link href="/methodology">read the methodology</Link>, or{" "}
+        <Link href="/corrections">report a correction</Link>.
       </p>
     </article>
   );
