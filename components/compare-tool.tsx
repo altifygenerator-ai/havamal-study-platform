@@ -173,15 +173,19 @@ export function CompareTool({
         ) : null}
       </aside>
       <section className="comparison-grid" aria-live="polite">
-        {visible.map(({ edition, passage }) => (
-          <PassageText
-            key={edition.slug}
-            edition={edition}
-            passage={passage}
-            headingLevel="h3"
-            showOldNorse={showOldNorse}
-          />
-        ))}
+        {visible.length ? (
+          visible.map(({ edition, passage }) => (
+            <PassageText
+              key={edition.slug}
+              edition={edition}
+              passage={passage}
+              headingLevel="h3"
+              showOldNorse={showOldNorse}
+            />
+          ))
+        ) : (
+          <div className="empty-state">Select at least one translation to compare.</div>
+        )}
       </section>
     </div>
   );
