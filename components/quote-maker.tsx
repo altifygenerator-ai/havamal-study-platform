@@ -71,9 +71,13 @@ export function QuoteMaker({
     passage?.editions.find((item) => item.edition.slug === editionSlug) ??
     passage?.editions[0];
   const chosenLines =
-    selected?.passage.text_lines.filter(
-      (_, index) => !selectedLines.length || selectedLines.includes(index),
-    ) ?? [];
+    selected?.passage.text_lines.filter((_, index) => selectedLines.includes(index)) ?? [];
+
+  useEffect(() => {
+    setSelectedLines(
+      selected?.passage.text_lines.map((_, index) => index) ?? [],
+    );
+  }, [slug, selected?.edition.slug]);
 
   useEffect(() => {
     if (initialSlug && allPassages.some((item) => item.slug === initialSlug)) {
@@ -87,7 +91,11 @@ export function QuoteMaker({
     setSlug(value);
     const next = allPassages.find((item) => item.slug === value);
     setEditionSlug(next?.editions[0]?.edition.slug ?? "");
-    setSelectedLines([]);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("passage", value);
+      window.history.replaceState(window.history.state, "", url);
+    }
   }
 
   function toggleLine(index: number) {
@@ -222,8 +230,7 @@ export function QuoteMaker({
             value={selected?.edition.slug || ""}
             onChange={(event) => {
               setEditionSlug(event.target.value);
-              setSelectedLines([]);
-            }}
+                      }}
           >
             {passage?.editions
               .filter((item) => item.edition.quoteCardExportAllowed)
@@ -241,7 +248,7 @@ export function QuoteMaker({
             <label className="quote-line-check" key={`${index}-${line}`}>
               <input
                 type="checkbox"
-                checked={!selectedLines.length || selectedLines.includes(index)}
+                checked={selectedLines.includes(index)}
                 onChange={() => toggleLine(index)}
               />
               <span>{line}</span>

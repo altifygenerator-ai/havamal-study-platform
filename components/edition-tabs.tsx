@@ -3,11 +3,9 @@
 import { useEffect, useState } from "react";
 import type { CanonicalPassage } from "@/lib/types";
 import { PassageText } from "@/components/passage-text";
-import { useCompleteCorpus } from "@/lib/use-complete-corpus";
 
 export function EditionTabs({ passage }: { passage: CanonicalPassage }) {
-  const corpus = useCompleteCorpus([passage]);
-  const completePassage = corpus.passages.find((item) => item.slug === passage.slug) ?? passage;
+  const completePassage = passage;
   const [selected, setSelected] = useState(passage.editions[0]?.edition.slug ?? "");
   const [showOldNorse, setShowOldNorse] = useState(false);
   const active = completePassage.editions.find((entry) => entry.edition.slug === selected) ?? completePassage.editions[0];
