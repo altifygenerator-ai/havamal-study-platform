@@ -14,11 +14,11 @@ export const metadata = createMetadata({
 
 export const revalidate = 43_200;
 
-const availabilityLabels: Record<SourceManifest["acquisitionStatus"], string> = {
-  bundled_partial: "Selected text available",
-  ready_to_fetch: "Full text available",
-  manual_review_required: "Being checked against the printed edition",
-  metadata_only: "Publication details only",
+const verificationLabels: Record<SourceManifest["acquisitionStatus"], string> = {
+  bundled_partial: "Reviewed sample; complete registered source used when available",
+  ready_to_fetch: "Registered public-domain source",
+  manual_review_required: "Digital transcription identified; scan verification is ongoing",
+  metadata_only: "Bibliographic record only",
 };
 
 export default async function Page() {
@@ -53,9 +53,9 @@ export default async function Page() {
             <tr>
               <th>Edition</th>
               <th>Text on the archive</th>
-              <th>Availability</th>
+              <th>Verification</th>
               <th>License</th>
-              <th>Read online</th>
+              <th>Source</th>
             </tr>
           </thead>
           <tbody>
@@ -75,14 +75,16 @@ export default async function Page() {
                   </td>
                   <td>{stanzaCount ? `${stanzaCount} stanzas` : "Not included"}</td>
                   <td>
-                    {stanzaCount
-                      ? "Available now"
-                      : manifest
-                        ? availabilityLabels[manifest.acquisitionStatus]
-                        : "Edition overview"}
+                    {manifest
+                      ? verificationLabels[manifest.acquisitionStatus]
+                      : "Edition overview"}
                   </td>
                   <td>{edition.licenseName}</td>
-                  <td>{stanzaCount ? "Yes" : "No"}</td>
+                  <td>
+                    <a href={manifest?.verificationUrl || edition.sourceLocation}>
+                      Open source ↗
+                    </a>
+                  </td>
                 </tr>
               );
             })}
