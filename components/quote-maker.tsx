@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CanonicalPassage } from "@/lib/types";
 import { useCompleteCorpus } from "@/lib/use-complete-corpus";
+import { track } from "@vercel/analytics";
 
 const formats = {
   square: [1080, 1080],
@@ -196,6 +197,13 @@ export function QuoteMaker({
     );
 
     if (download) {
+      track("Quote card exported", {
+        passage: slug,
+        edition: selected.edition.slug,
+        format,
+        template,
+        alignment,
+      });
       const link = document.createElement("a");
       link.download = `havamal-${selected.edition.slug}-${selected.passage.source_stanza_number}.png`;
       link.href = canvas.toDataURL("image/png");

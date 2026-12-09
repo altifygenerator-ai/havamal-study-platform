@@ -124,16 +124,19 @@ function sectionForBellows(number) {
 function themesFor(lines) {
   const text = lines.join(" ").toLowerCase();
   const map = [
-    ["hospitality", /guest|host|feast|food|drink|door|house/],
-    ["friendship", /friend|trust|gift/],
-    ["speech", /speech|speak|word|tongue|silence/],
-    ["wisdom", /wise|wisdom|wit|knowledge|counsel/],
-    ["moderation", /measure|drunk|ale|beer|mead/],
-    ["reputation", /fame|renown|praise|name/],
-    ["death", /die|death|corpse|pyre/],
-    ["runes", /rune/],
-    ["travel", /wander|road|journey|farer|ship/],
-    ["generosity", /give|gift|generous/],
+    ["hospitality", /\b(guest|guests|host|hosts|feast|food|clothes?|clothing|doorways?|house|hall|shelter|welcome|welcoming)\b/],
+    ["watchfulness", /\b(watch|watches|watchful|wary|cautious|beware|foe|foes|danger|heed|guard)\b/],
+    ["friendship", /\b(friend|friends|friendship|trust|trusted|companion|companions|fellow|fellows|loyal|loyalty)\b/],
+    ["speech", /\b(speech|speak|speaks|speaking|word|words|tongue|silent|silence|listen|listens|boast|boasting)\b/],
+    ["wisdom", /\b(wise|wisdom|wit|wits|knowledge|counsel|learn|learning|understanding|sage)\b/],
+    ["drink", /\b(drink|drinks|drunk|ale|beer|mead|cup|cups)\b/],
+    ["reputation", /\b(fame|renown|praise|reputation|memory|honour|honor|deed|deeds)\b/],
+    ["life-and-death", /\b(die|dies|died|death|dead|corpse|pyre|grave|sick|sickness|alive|living)\b/],
+    ["runes", /\b(rune|runes|runic)\b/],
+    ["travel", /\b(wander|wanders|wanderer|road|roads|journey|journeys|farer|ship|ships|travel|travels|mountain|mountains|firth)\b/],
+    ["generosity", /\b(give|gives|giving|gift|gifts|generous|liberal|giver|givers)\b/],
+    ["wealth", /\b(wealth|gold|silver|rich|riches|poor|poverty|property|cattle)\b/],
+    ["kinship", /\b(kin|kinsman|kinsmen|kindred|brother|brothers|sister|sisters|son|sons|daughter|daughters|child|children|father|mother)\b/],
   ];
   return map.filter(([, pattern]) => pattern.test(text)).map(([slug]) => slug);
 }
@@ -172,7 +175,7 @@ async function parseBellows(manifest) {
     if (records.length !== 165) throw new Error(`Wikisource parsed ${records.length}; expected 165.`);
     return records;
   } catch (error) {
-    return parseWeVikingsEnglish("https://wevikings.com/library/poetry/havamal/henry-adams-bellows/", 165);
+    return parseWeVikingsEnglish("https://wevikings.com/library/havamal/henry-adams-bellows-1923/", 165);
   }
 }
 
@@ -191,7 +194,7 @@ async function parseThorpe(manifest) {
     if (records.length !== 166) throw new Error(`Project Gutenberg parsed ${records.length}; expected 166.`);
     return records;
   } catch (error) {
-    return parseWeVikingsEnglish("https://wevikings.com/library/havamal-eng/", 166);
+    return parseWeVikingsEnglish("https://wevikings.com/library/havamal/benjamin-thorpe-1866/", 166);
   }
 }
 
