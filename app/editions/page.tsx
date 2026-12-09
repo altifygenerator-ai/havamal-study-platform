@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { editionRegistry } from "@/lib/data";
+import { getCompleteCorpus, getCompleteEditionSource } from "@/lib/complete-corpus";
 import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Hávamál Editions and Translators",
@@ -10,7 +11,20 @@ export const metadata = createMetadata({
 
 
 
-export default function Page() {
+export const revalidate = 43_200;
+
+export default async function Page() {
+  await getCompleteCorpus();
+  const sources = await Promise.all(
+    editionRegistry.map((edition) => getCompleteEditionSource(edition.slug)),
+  );
+  const stanzaCounts = new Map(
+    editionRegistry.map((edition, index) => [
+      edition.slug,
+      sources[index]?.passages.length ?? 0,
+    ]),
+  );
+
   return (
     <div className="page-shell">
       <header className="page-heading">
@@ -25,10 +39,16 @@ export default function Page() {
         <Link href="/free-editions">Free editions, scans, and PDFs</Link>
       </nav>
       <div className="card-list">
-        {editionRegistry.map((edition) => (
+        {editionRegistry.map((edition) => {
+          const stanzaCount = stanzaCounts.get(edition.slug) ?? 0;
+          return (
           <article className="flat-card" key={edition.slug}>
             <div className="section-kicker">
-              {edition.enabled ? "Read online" : "Edition overview"}
+              {stanzaCount
+                ? `Read online · ${stanzaCount} stanzas`
+                : edition.licenseStatus === "permission_required"
+                  ? "Edition overview"
+                  : "Text temporarily unavailable"}
             </div>
             <h2>{edition.translator || edition.editor}</h2>
             <p>
@@ -36,10 +56,11 @@ export default function Page() {
             </p>
             <p>{edition.licenseName}</p>
             <Link href={`/editions/${edition.slug}`}>
-              {edition.enabled ? "Open this edition" : "About this edition"}
+              {stanzaCount ? "Open this edition" : "About this edition"}
             </Link>
           </article>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
