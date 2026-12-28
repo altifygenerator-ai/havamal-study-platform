@@ -109,6 +109,7 @@ export default async function HomePage() {
               every passage.
             </p>
             <Link href="/editions">Browse editions →</Link>
+            <p><Link href="/havamal/overview">About the poem and its manuscript</Link></p>
           </article>
           <article className="span-5 manuscript-note">
             <span className="note-number">03</span>
