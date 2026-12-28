@@ -15,9 +15,10 @@ export const metadata = createMetadata({
 export const revalidate = 43_200;
 
 const verificationLabels: Record<SourceManifest["acquisitionStatus"], string> = {
+  bundled_verified: "Complete digital edition; page-image collation pending",
   bundled_partial: "Reviewed sample; complete registered source used when available",
   ready_to_fetch: "Registered public-domain source",
-  manual_review_required: "Digital transcription identified; scan verification is ongoing",
+  manual_review_required: "Withheld pending edition verification",
   metadata_only: "Bibliographic record only",
 };
 
@@ -39,11 +40,10 @@ export default async function Page() {
       <header className="page-heading">
         <div>
           <div className="section-kicker">Sources</div>
-          <h1>Every translation begins with a named edition.</h1>
+          <h1>Text sources and editions</h1>
         </div>
         <p>
-          The archive identifies where each text came from, who translated or edited it,
-          when it was published, and how it may be shared.
+          The sources below identify the printing or digital transcription used for each translation. Text is published only when the edition and transcription are established.
         </p>
       </header>
 
