@@ -42,7 +42,7 @@ export async function generateMetadata({
     title: `${name} Hávamál Translation (${edition.publicationYear})`,
     description: metadataOnly
       ? `Bibliographic information for ${name}’s ${edition.publicationYear} Hávamál edition, with publication and source details. Copyrighted text is not reproduced here.`
-      : `Read about ${name}’s ${edition.publicationYear} Hávamál edition, including publication details, source information, license terms, and ${stanzaCount || "available"} stanzas.`,
+      : `Read about ${name}’s ${edition.publicationYear} Hávamál edition, including publication details, source information and license terms${stanzaCount ? `, with ${stanzaCount} stanzas to read` : ""}.`,
     path: `/editions/${slug}`,
     // The bibliographic page remains useful and stable even if a registered
     // source is temporarily unavailable. Avoid flipping noindex on transient
@@ -122,7 +122,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 : edition.licenseStatus === "permission_required"
                   ? "Not reproduced"
                   : edition.enabled && edition.fullTextDisplayAllowed
-                    ? "Temporarily unavailable"
+                    ? "Pending source verification"
                     : "Unavailable"}
             </dd>
             <dt>Noncommercial reuse</dt>
@@ -130,13 +130,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <dt>Commercial reuse</dt>
             <dd>{availability(edition.commercialReuseAllowed, "Permitted", "Not confirmed")}</dd>
             <dt>Quote cards</dt>
-            <dd>{availability(edition.quoteCardExportAllowed, "Available", "Unavailable")}</dd>
+            <dd>{availability(Boolean(passages.length) && edition.quoteCardExportAllowed, "Available", "Unavailable")}</dd>
             <dt>Attribution</dt>
             <dd>{edition.attributionText}</dd>
           </dl>
         </article>
       </div>
 
+      {edition.sourceNotes ? <p className="manuscript-note">{edition.sourceNotes}</p> : null}
       <h2 className="rule-heading">Stanzas in this edition</h2>
       {passages.length ? (
         <div className="passage-index">
@@ -177,11 +178,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </div>
       ) : edition.enabled && edition.fullTextDisplayAllowed ? (
         <div className="manuscript-note">
-          <h2>Text temporarily unavailable</h2>
+          <h2>Text not yet verified</h2>
           <p>
-            This edition is registered for reading in the archive, but its source text
-            did not load in the current corpus build. The archive does not substitute a
-            different edition or an uncertain transcription when that happens.
+            The text is not reproduced here until the source and transcription have been checked. You can consult the registered source below.
           </p>
           <p>
             <a href={edition.sourceLocation}>Open the registered source →</a>

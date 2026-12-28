@@ -47,7 +47,7 @@ export function getAllPassages(): CanonicalPassage[] {
     const edition = editionRegistry.find((entry) => entry.slug === file.edition.slug) ?? file.edition;
     if (!canDisplayEdition(edition)) continue;
 
-    for (const passage of file.passages.filter((entry) => entry.review_status === "published")) {
+    for (const passage of file.passages.filter((entry) => entry.review_status === "published" && Boolean(entry.canonical_slug) && entry.alignment_confidence !== "uncertain" && entry.alignment_relation !== "uncertain")) {
       const canonicalSlugs = passage.canonical_span?.length
         ? passage.canonical_span
         : [passage.canonical_slug];

@@ -16,13 +16,13 @@ const readingNotes: Record<string, string> = {
   "bellows-1923":
     "A public-domain English translation published in 1923. The archive uses Bellows as its internal comparison anchor while preserving every edition’s own printed numbering.",
   "thorpe-1866":
-    "A public-domain English translation from 1866. Thorpe’s printed stanza divisions differ in places from later editions, so the archive keeps his numbering intact.",
+    "Thorpe’s 1866 translation, presented here from the 1906 reprint. His stanza divisions differ in places from other editions.",
   "bray-1908":
     "A public-domain 1908 edition with English translation and Old Norse text, useful for readers who want the translation beside the original language.",
   "hollander-1928":
-    "The original 1928 English translation. This archive uses only that public-domain U.S. edition, not Hollander’s later revised text.",
+    "The original 1928 English translation. The archive is awaiting a verified copy of that printing, not Hollander’s later revised text.",
   "pettit-2023":
-    "A modern dual-language English and Old Norse edition released under CC BY-NC 4.0. It is available here only while the archive remains noncommercial.",
+    "A modern dual-language English and Old Norse edition released under CC BY-NC 4.0. Read the publisher’s edition while the archive checks its transcription for noncommercial use.",
   "crawford-permission-pending":
     "A modern copyrighted English translation. The archive provides bibliographic information and an official source link but does not reproduce the text.",
 };
@@ -33,7 +33,7 @@ function availabilityText(
 ) {
   if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas`;
   if (edition.licenseStatus === "permission_required") return "Edition information";
-  if (edition.enabled && edition.fullTextDisplayAllowed) return "Text temporarily unavailable";
+  if (edition.enabled && edition.fullTextDisplayAllowed) return "Pending source verification";
   return "Edition information";
 }
 
