@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { HavamalBrowser } from "@/components/havamal-browser";
 import { JsonLd } from "@/components/json-ld";
 import { getCompleteCorpus } from "@/lib/complete-corpus";
@@ -41,6 +42,7 @@ export default async function Page() {
       <header className="page-heading">
         <h1>Browse the Hávamál</h1>
         <p>Search by word, phrase, theme, translator, or printed stanza number.</p>
+        <p><Link href="/havamal/overview">About the poem and its manuscript</Link>{" · "}<Link href="/editions">Printed editions</Link></p>
       </header>
       <HavamalBrowser passages={corpus.passages} themes={themeRegistry} />
     </div>
