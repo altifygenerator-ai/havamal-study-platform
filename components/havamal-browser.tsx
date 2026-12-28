@@ -24,6 +24,7 @@ export function HavamalBrowser({
   const [theme, setTheme] = useState("");
   const [view, setView] = useState<"compact" | "reading">("compact");
   const [message, setMessage] = useState("");
+  const printedEditions = useMemo(() => Array.from(new Map(allPassages.flatMap((item) => item.editions.map(({ edition }) => [edition.slug, edition] as const))).values()), [allPassages]);
 
   const visible = useMemo(() => {
     const normalizedQuery = normalizeSearchText(query);
@@ -41,8 +42,9 @@ export function HavamalBrowser({
         normalizeSearchText(
           [
             passage.source_stanza_number,
-            edition.translator,
+            edition.translator ?? edition.editor,
             passage.section,
+            ...(passage.old_norse_lines ?? []),
             ...passage.text_lines,
           ].join(" "),
         ).includes(normalizedQuery),
@@ -58,24 +60,15 @@ export function HavamalBrowser({
 
   function jumpToPrintedNumber(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const value = new FormData(event.currentTarget)
-      .get("number")
-      ?.toString()
-      .trim();
-
-    const match = allPassages.find((passage) =>
-      passage.editions.some(
-        ({ passage: editionPassage }) =>
-          editionPassage.source_stanza_number === value,
-      ),
-    );
-
-    if (match) {
-      window.location.assign(`/havamal/stanza/${match.slug}`);
+    const form = new FormData(event.currentTarget);
+    const number = form.get("number")?.toString().trim() ?? "";
+    const editionSlug = form.get("edition")?.toString() ?? "";
+    if (!/^[1-9][0-9]*$/.test(number) || !printedEditions.some((edition) => edition.slug === editionSlug)) {
+      setMessage("Choose an edition and enter its printed stanza number.");
       return;
     }
-
-    setMessage("That printed stanza number is not available in the loaded editions.");
+    // Open the printed edition itself, not the first cross-edition number match.
+    window.location.assign(`/editions/${editionSlug}/stanza/${number}`);
   }
 
   return (
@@ -126,8 +119,15 @@ export function HavamalBrowser({
 
         <form onSubmit={jumpToPrintedNumber}>
           <label>
+            Printed edition
+            <select name="edition" required defaultValue="">
+              <option value="" disabled>Choose an edition</option>
+              {printedEditions.map((edition) => <option key={edition.slug} value={edition.slug}>{edition.translator ?? edition.editor} ({edition.publicationYear})</option>)}
+            </select>
+          </label>
+          <label>
             Go to printed number
-            <input name="number" inputMode="numeric" />
+            <input name="number" inputMode="numeric" required pattern="[1-9][0-9]*" />
           </label>
           <button type="submit">Open</button>
         </form>
