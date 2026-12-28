@@ -81,7 +81,7 @@ export interface CorpusSourceStatus {
 export interface SourceManifest {
   editionSlug: string;
   outputFile: string;
-  acquisitionStatus: "bundled_partial" | "ready_to_fetch" | "manual_review_required" | "metadata_only";
+  acquisitionStatus: "bundled_verified" | "bundled_partial" | "ready_to_fetch" | "manual_review_required" | "metadata_only";
   expectedStanzaCount?: number;
   sourceUrl: string;
   verificationUrl: string;
