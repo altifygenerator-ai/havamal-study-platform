@@ -39,7 +39,7 @@ export default function Page() {
       <p>
         A digital transcription can be confidently matched to the corresponding passage
         in another edition without that transcription having been checked line by line
-        against a printed scan by this archive. The sources page states the current
+        against a printed scan by this archive. Texts checked against a named digital edition are stored with that edition’s page references and translator notes, rather than fetched from the web at reading time. The sources page states the current
         verification status separately from the alignment used for comparison.
       </p>
 
