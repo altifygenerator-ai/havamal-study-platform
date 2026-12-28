@@ -52,7 +52,11 @@ export function PassageText({
       <footer>
         <span>{edition.editionTitle}</span>
         <span>{edition.licenseName}</span>
+        <span><a href={passage.source_reference}>Source</a>{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
       </footer>
+      {passage.alignment_relation && passage.alignment_relation !== "one_to_one" && passage.alignment_relation !== "uncertain" ? (
+        <p className="muted">This edition divides the passage differently.</p>
+      ) : null}
     </article>
   );
 }
