@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/json-ld";
 import { StudyActions } from "@/components/study-actions";
 import { getCompleteCorpus, getCompletePassage } from "@/lib/complete-corpus";
 import { getAllPassages, themeRegistry } from "@/lib/data";
+import { starterGuides } from "@/lib/study-guides";
 import {
   absoluteUrl,
   breadcrumbJsonLd,
@@ -182,13 +183,13 @@ export default async function Page({
           </nav>
 
           <AllEditionTexts
-            excludeEditionSlug={primary.edition.slug}
             passage={passage}
           />
 
           <section className="source-panel">
             <div className="section-kicker">Source</div>
             <h2>{primary.edition.editionTitle}</h2>
+            <p><Link href="/sources">Source verification status</Link>{" · "}<Link href={`/editions/${primary.edition.slug}`}>Edition record</Link></p>
             <p>{primary.edition.attributionText}</p>
             <dl>
               <dt>Translator or editor</dt>
@@ -205,6 +206,17 @@ export default async function Page({
               </dd>
             </dl>
           </section>
+
+          {starterGuides.some((guide) => guide.passageSlugs.includes(passage.slug)) ? (
+            <section className="manuscript-note">
+              <h2>Study guides for this passage</h2>
+              <ul>
+                {starterGuides.filter((guide) => guide.passageSlugs.includes(passage.slug)).map((guide) => (
+                  <li key={guide.slug}><Link href={`/study/${guide.slug}`}>{guide.title}</Link></li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           {related.length ? (
             <section>
@@ -246,7 +258,7 @@ export default async function Page({
           <dl>
             <dt>Passage</dt>
             <dd>{passage.internalReference}</dd>
-            <dt>Edition numbers</dt>
+            <dt>Printed stanza numbers</dt>
             <dd>
               {passage.editions.map(({ edition, passage: editionPassage }) => (
                 <span className="edition-reference-line" key={edition.slug}>
@@ -255,6 +267,8 @@ export default async function Page({
                 </span>
               ))}
             </dd>
+            <dt>Numbering</dt>
+            <dd>Passage references follow the archive’s Bellows comparison index. Printed stanza numbers may differ. <Link href="/methodology">How alignment works</Link>.</dd>
             <dt>Themes</dt>
             <dd className="theme-tags">
               {passage.themes.map((theme) => {

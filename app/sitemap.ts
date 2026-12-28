@@ -12,10 +12,15 @@ export const revalidate = 86_400;
 // every request.
 const CONTENT_RELEASE = new Date("2026-12-09T00:00:00.000Z");
 
+const STUDY_RELEASE = new Date("2026-12-27T00:00:00.000Z");
+const UPDATED_CORE_ROUTES = new Set(["/", "/havamal", "/havamal/overview", "/compare", "/quote-maker", "/methodology"]);
+
 const CORE_ROUTES = [
   "/",
   "/havamal",
+  "/havamal/overview",
   "/compare",
+  "/quote-maker",
   "/themes",
   "/editions",
   "/translations",
@@ -42,11 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
     ...CORE_ROUTES.map((path) => ({
       url: absoluteUrl(path),
-      lastModified: CONTENT_RELEASE,
+      lastModified: UPDATED_CORE_ROUTES.has(path) ? STUDY_RELEASE : CONTENT_RELEASE,
     })),
     ...passages.map((passage) => ({
       url: absoluteUrl(`/havamal/stanza/${passage.slug}`),
-      lastModified: CONTENT_RELEASE,
+      lastModified: STUDY_RELEASE,
     })),
     ...themeRegistry
       .filter((theme) => themeSlugs.has(theme.slug))

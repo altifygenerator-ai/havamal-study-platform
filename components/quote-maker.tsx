@@ -63,14 +63,14 @@ export function QuoteMaker({
   const [sizeScale, setSizeScale] = useState(1);
   const [selectedLines, setSelectedLines] = useState<number[]>([]);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const manuallySelected = useRef(false);
 
   const passage = useMemo(
     () => allPassages.find((item) => item.slug === slug) ?? allPassages[0],
     [allPassages, slug],
   );
-  const selected =
-    passage?.editions.find((item) => item.edition.slug === editionSlug) ??
-    passage?.editions[0];
+  const exportable = passage?.editions.filter(({ edition }) => edition.quoteCardExportAllowed) ?? [];
+  const selected = exportable.find((item) => item.edition.slug === editionSlug) ?? exportable[0];
   const chosenLines =
     selected?.passage.text_lines.filter((_, index) => selectedLines.includes(index)) ?? [];
 
@@ -81,7 +81,7 @@ export function QuoteMaker({
   }, [slug, selected?.edition.slug]);
 
   useEffect(() => {
-    if (initialSlug && allPassages.some((item) => item.slug === initialSlug)) {
+    if (!manuallySelected.current && initialSlug && allPassages.some((item) => item.slug === initialSlug)) {
       setSlug(initialSlug);
     } else if (!allPassages.some((item) => item.slug === slug)) {
       setSlug(allPassages[0]?.slug ?? "");
@@ -89,9 +89,10 @@ export function QuoteMaker({
   }, [allPassages, initialSlug, slug]);
 
   function choosePassage(value: string) {
+    manuallySelected.current = true;
     setSlug(value);
     const next = allPassages.find((item) => item.slug === value);
-    setEditionSlug(next?.editions[0]?.edition.slug ?? "");
+    setEditionSlug(next?.editions.find(({ edition }) => edition.quoteCardExportAllowed)?.edition.slug ?? "");
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
       url.searchParams.set("passage", value);
@@ -108,7 +109,12 @@ export function QuoteMaker({
   }
 
   function render(download = false) {
-    if (!selected || !canvasRef.current) return;
+    if (!canvasRef.current) return;
+    if (!selected || !selected.edition.quoteCardExportAllowed || !chosenLines.length) {
+      const canvas = canvasRef.current;
+      canvas.getContext("2d")?.clearRect(0, 0, canvas.width, canvas.height);
+      return;
+    }
 
     const [width, height] = formats[format];
     const canvas = canvasRef.current;
@@ -212,10 +218,10 @@ export function QuoteMaker({
   }
 
   useEffect(() => {
-    if (selected) render(false);
+    render(false);
     // Canvas rendering is intentionally driven by the complete control state.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [slug, editionSlug, format, template, alignment, sizeScale, selectedLines.join(",")]);
+  }, [slug, editionSlug, format, template, alignment, sizeScale, selectedLines.join(","), selected?.edition.slug, selected?.passage.text_lines.join("\n")]);
 
   return (
     <>
@@ -240,9 +246,7 @@ export function QuoteMaker({
               setEditionSlug(event.target.value);
                       }}
           >
-            {passage?.editions
-              .filter((item) => item.edition.quoteCardExportAllowed)
-              .map(({ edition }) => (
+            {exportable.map(({ edition }) => (
                 <option key={edition.slug} value={edition.slug}>
                   {edition.translator ?? edition.editor}
                 </option>
@@ -297,7 +301,7 @@ export function QuoteMaker({
         </label>
 
         <fieldset>
-          <legend>Approved archive template</legend>
+          <legend>Card style</legend>
           {(Object.entries(templates) as Array<[Template, (typeof templates)[Template]]>).map(
             ([value, config]) => (
               <label className="check-row" key={value}>
@@ -313,12 +317,12 @@ export function QuoteMaker({
           )}
         </fieldset>
 
-        <button type="button" className="button-secondary" onClick={() => render(true)}>
+        {!selected && <p className="muted">No edition of this passage is available for quote export.</p>}
+        <button type="button" className="button-secondary" disabled={!selected || !chosenLines.length} onClick={() => render(true)}>
           Export PNG
         </button>
         <p className="muted">
-          Required attribution is always included. The text is never rewritten or sent to
-          an image API.
+          The translator, edition, stanza number, and license appear on every card.
         </p>
       </form>
 
