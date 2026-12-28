@@ -10,7 +10,7 @@ const manifests = JSON.parse(await readFile(path.join(root, "data/source-manifes
 const editions = JSON.parse(await readFile(path.join(root, "data/editions.json"), "utf8"));
 const requested = process.argv.find((arg) => arg.startsWith("--edition="))?.split("=")[1];
 const force = process.argv.includes("--force");
-const targets = manifests.filter((manifest) => manifest.parser !== "none" && (!requested || manifest.editionSlug === requested));
+const targets = manifests.filter((manifest) => manifest.acquisitionStatus !== "bundled_verified" && manifest.parser !== "none" && (!requested || manifest.editionSlug === requested));
 
 if (!targets.length) {
   console.error(requested ? `No fetchable manifest found for ${requested}.` : "No fetchable source manifests found.");
