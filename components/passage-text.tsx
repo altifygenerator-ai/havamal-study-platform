@@ -52,8 +52,15 @@ export function PassageText({
       <footer>
         <span>{edition.editionTitle}</span>
         <span>{edition.licenseName}</span>
+        {passage.source_page ? <span>Source page {passage.source_page}</span> : null}
         <span><a href={passage.source_reference}>Source</a>{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
       </footer>
+      {passage.footnotes.length ? (
+        <details className="manuscript-note">
+          <summary>Notes from the published edition</summary>
+          {passage.footnotes.map((note, index) => <p key={index}>{note}</p>)}
+        </details>
+      ) : null}
       {passage.alignment_relation && passage.alignment_relation !== "one_to_one" && passage.alignment_relation !== "uncertain" ? (
         <p className="muted">This edition divides the passage differently.</p>
       ) : null}
