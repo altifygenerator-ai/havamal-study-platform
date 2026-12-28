@@ -2,26 +2,26 @@
   {
     "editionSlug": "bellows-1923",
     "outputFile": "bellows-havamal.json",
-    "acquisitionStatus": "bundled_partial",
+    "acquisitionStatus": "bundled_verified",
     "expectedStanzaCount": 165,
-    "sourceUrl": "https://en.wikisource.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&titles=The_Poetic_Edda_(tr._Bellows)/Hovamol&format=json&formatversion=2",
-    "verificationUrl": "https://www.gutenberg.org/ebooks/73533",
+    "sourceUrl": "https://www.gutenberg.org/files/73533/73533-h/73533-h.htm#ch1.2",
+    "verificationUrl": "https://www.gutenberg.org/files/73533/73533-h/73533-h.htm#ch1.2",
     "licenseUrl": "https://www.gutenberg.org/policy/permission.html",
     "parser": "bellows-wikisource",
     "autoPublish": false,
-    "notes": "Public-domain English translation. Fetch replaces the partial bundled sample with the full 165-stanza transcription, but new records remain needs_review until an editor approves them."
+    "notes": "All 165 printed stanzas are transcribed from Project Gutenberg ebook 73533, including editorial brackets, gaps, caesuras, and the numbered stanza notes. Digital transcription checked; independent page-image collation remains pending."
   },
   {
     "editionSlug": "thorpe-1866",
     "outputFile": "thorpe-havamal.json",
-    "acquisitionStatus": "ready_to_fetch",
+    "acquisitionStatus": "bundled_verified",
     "expectedStanzaCount": 166,
     "sourceUrl": "https://www.gutenberg.org/files/14726/14726-h/14726-h.htm",
     "verificationUrl": "https://www.gutenberg.org/ebooks/14726",
     "licenseUrl": "https://www.gutenberg.org/policy/permission.html",
     "parser": "thorpe-gutenberg",
     "autoPublish": false,
-    "notes": "Public-domain English translation. Printed numbering is retained. Its 166 stanzas must be aligned separately rather than renumbered to match Bellows."
+    "notes": "All 166 numbered passages and linked notes from the 1906 Norrœna Society reprint of Thorpe’s 1866 translation. This digital edition presents the verses as paragraphs; the 1866 first printing has not been fully collated. First printing: archive.org/details/eddasmundarhinns00lond."
   },
   {
     "editionSlug": "bray-1908",
@@ -33,7 +33,7 @@
     "licenseUrl": "https://creativecommons.org/public-domain/mark/1.0/",
     "parser": "bray-wevikings",
     "autoPublish": false,
-    "notes": "Public-domain 1908 edition. The web transcription is an acquisition aid only; every stanza must be checked against the scan because other websites publish edited or reworked Bray text."
+    "notes": "English and Old Norse are withheld pending comparison with the facing pages of the 1908 printing. Earlier web imports included mixed-language and transcription errors."
   },
   {
     "editionSlug": "hollander-1928",
@@ -45,7 +45,7 @@
     "licenseUrl": "https://blogs.loc.gov/copyright/2024/01/lifecycle-of-copyright-1928-works-in-the-public-domain/",
     "parser": "hollander-wevikings",
     "autoPublish": false,
-    "notes": "Original 1928 English translation only. It entered the U.S. public domain in 2024. Do not substitute text from the later revised edition; preserve printed wording, notes, and numbering."
+    "notes": "The original 1928 printing has not been verified. The 1962 revised translation must not be substituted. No text is published here until the first edition is checked."
   },
   {
     "editionSlug": "pettit-2023",
@@ -53,11 +53,11 @@
     "acquisitionStatus": "manual_review_required",
     "expectedStanzaCount": 164,
     "sourceUrl": "https://books.openbookpublishers.com/10.11647/obp.0308.xml.zip",
-    "verificationUrl": "https://www.openbookpublishers.com/books/10.11647/obp.0308",
+    "verificationUrl": "https://www.openbookpublishers.com/books/10.11647/obp.0308/chapters/10.11647/obp.0308.02",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
     "parser": "pettit-obp",
     "autoPublish": false,
-    "notes": "Official dual-language edition under CC BY-NC 4.0. Import is allowed only while PROJECT_COMMERCIAL_MODE=false and must preserve attribution, English, Old Norse, notes, and editorial marks."
+    "notes": "The publisher’s 2023 dual-language edition is identified, but its English, Old Norse, notes, and numbering have not been verified for import. Read the publisher’s edition in the meantime. The CC BY-NC license requires noncommercial use."
   },
   {
     "editionSlug": "crawford-permission-pending",
