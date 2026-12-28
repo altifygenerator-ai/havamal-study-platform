@@ -48,7 +48,7 @@ export default async function Page() {
                 ? `Read online · ${stanzaCount} stanzas`
                 : edition.licenseStatus === "permission_required"
                   ? "Edition overview"
-                  : "Text temporarily unavailable"}
+                  : "Pending source verification"}
             </div>
             <h2>{edition.translator || edition.editor}</h2>
             <p>
