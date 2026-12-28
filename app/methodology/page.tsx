@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Text and Alignment Methodology",
@@ -64,6 +65,15 @@ export default function Page() {
         presented separately. A reader’s interpretation is never presented as part of the
         original text or as scholarly consensus.
       </p>
+
+      <h2>Historical context</h2>
+      <p>
+        The date of a surviving manuscript is not necessarily the date of the poem it contains.
+        The archive distinguishes the manuscript, later printed editions, translations, and
+        modern interpretations. Historical commentary should cite a named source. Where authorship,
+        dating, or meaning is disputed, the uncertainty should remain visible.
+      </p>
+      <p><Link href="/havamal/overview">The Hávamál and its manuscript</Link></p>
 
       <h2>Corrections</h2>
       <p>
