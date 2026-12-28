@@ -12,17 +12,17 @@ export function AllEditionTexts({
     ({ edition }) => edition.slug !== excludeEditionSlug,
   );
 
-  if (!editions.length) return null;
+  if (passage.editions.length < 2 || !editions.length) return null;
 
   return (
     <details className="all-edition-details">
       <summary>
-        View all translations together
-        <span>{editions.length + 1} editions</span>
+        {excludeEditionSlug ? "View other translations" : "View all translations together"}
+        <span>{editions.length} editions</span>
       </summary>
       <section aria-labelledby="other-translations-heading">
         <h2 className="sr-only" id="other-translations-heading">
-          Other translations of this passage
+          Available editions of this passage
         </h2>
         <div className="comparison-grid all-edition-grid">
           {editions.map(({ edition, passage: editionPassage }) => (
