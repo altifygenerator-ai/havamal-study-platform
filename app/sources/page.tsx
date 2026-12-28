@@ -15,7 +15,7 @@ export const metadata = createMetadata({
 export const revalidate = 43_200;
 
 const verificationLabels: Record<SourceManifest["acquisitionStatus"], string> = {
-  bundled_verified: "Complete digital edition; page-image collation pending",
+  bundled_verified: "Complete digital text; compared with original-print OCR",
   bundled_partial: "Reviewed sample; complete registered source used when available",
   ready_to_fetch: "Registered public-domain source",
   manual_review_required: "Withheld pending edition verification",
@@ -84,6 +84,8 @@ export default async function Page() {
                     <a href={manifest?.verificationUrl || edition.sourceLocation}>
                       Open source ↗
                     </a>
+                    {edition.slug === "bellows-1923" ? <small><a href="https://archive.org/details/poeticedda00belluoft">1923 printing scan</a></small> : null}
+                    {edition.slug === "thorpe-1866" ? <small><a href="https://archive.org/details/eddasmundarhinns00lond">1866 first printing scan</a></small> : null}
                   </td>
                 </tr>
               );
