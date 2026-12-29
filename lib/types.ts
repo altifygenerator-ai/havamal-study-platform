@@ -40,6 +40,7 @@ export interface SourcePassage {
   section: string;
   text_lines: string[];
   old_norse_lines?: string[];
+  text_italic_spans?: Array<Array<[number, number]>>;
   prose_note?: string | null;
   footnotes: string[];
   source_page?: string | null;
@@ -54,6 +55,7 @@ export interface SourceFile {
   schema_version: 1;
   edition: EditionRegistryEntry;
   passages: SourcePassage[];
+  editorial_commentary?: { title: string; source_page: string; source_reference: string; paragraphs: string[] };
 }
 
 export interface CanonicalPassage {
