@@ -19,7 +19,7 @@ export function EditionTabs({ passage }: { passage: CanonicalPassage }) {
   return (
     <div>
       <div className="edition-control-row">
-        <div className="archive-tabs" role="tablist" aria-label="Available translations">
+        <div className="archive-tabs" role="tablist" aria-label="Available editions">
           {completePassage.editions.map(({ edition, passage: editionPassage }) => (
             <button
               key={edition.slug}
@@ -28,7 +28,7 @@ export function EditionTabs({ passage }: { passage: CanonicalPassage }) {
               onClick={() => setSelected(edition.slug)}
             >
               <span>{edition.translator ?? edition.editor}</span>
-              <small>stanza {editionPassage.source_stanza_number}</small>
+              <small>{edition.language === "Old Norse" ? "Old Norse · " : ""}stanza {editionPassage.source_stanza_number}</small>
             </button>
           ))}
         </div>
