@@ -158,7 +158,7 @@ export function CompareTool({
         ) : null}
         {current ? (
           <fieldset>
-            <legend>Translations (up to four)</legend>
+            <legend>Editions (up to four)</legend>
             {current.editions.map(({ edition, passage }) => (
               <label key={edition.slug} className="check-row">
                 <input
@@ -167,7 +167,7 @@ export function CompareTool({
                   onChange={() => toggle(edition.slug)}
                 />
                 <span>
-                  {edition.translator ?? edition.editor}
+                  {edition.translator ?? edition.editor}{edition.language === "Old Norse" ? " (Old Norse)" : ""}
                   <small>stanza {passage.source_stanza_number}</small>
                 </span>
               </label>
@@ -197,7 +197,7 @@ export function CompareTool({
             />
           ))
         ) : (
-          <div className="empty-state">Select at least one translation to compare.</div>
+          <div className="empty-state">Select at least one edition to compare.</div>
         )}
       </section>
     </div>
