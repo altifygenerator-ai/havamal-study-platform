@@ -44,6 +44,7 @@ export interface SourcePassage {
   footnotes: string[];
   source_page?: string | null;
   source_reference: string;
+  old_norse_source_reference?: string;
   license_reference: string;
   review_status: ReviewStatus;
   themes: string[];

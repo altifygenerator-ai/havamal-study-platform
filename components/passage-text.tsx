@@ -25,7 +25,7 @@ export function PassageText({
       {showOldNorse && passage.old_norse_lines?.length ? (
         <div className="parallel-text-leaves">
           <section>
-            <div className="parallel-label">Old Norse</div>
+            <div className="parallel-label">Old Norse (edited text)</div>
             <blockquote lang="non">
               {passage.old_norse_lines.map((line, index) => (
                 <span key={`non-${index}-${line}`}>{line}</span>
@@ -51,9 +51,10 @@ export function PassageText({
 
       <footer>
         <span>{edition.editionTitle}</span>
-        <span>{edition.licenseName}</span>
+        <span><a href={passage.license_reference}>{edition.licenseName}</a></span>
         {passage.source_page ? <span>Source page {passage.source_page}</span> : null}
-        <span><a href={passage.source_reference}>Source</a>{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
+        <span><a href={passage.source_reference}>{passage.old_norse_source_reference ? "English source" : "Source"}</a>{passage.old_norse_source_reference ? <>{" · "}<a href={passage.old_norse_source_reference}>Old Norse source</a></> : null}{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
+        {edition.licenseStatus === "licensed" ? <small>{edition.attributionText}</small> : null}
       </footer>
       {passage.footnotes.length ? (
         <details className="manuscript-note">

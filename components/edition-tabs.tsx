@@ -7,11 +7,11 @@ import { PassageText } from "@/components/passage-text";
 export function EditionTabs({ passage }: { passage: CanonicalPassage }) {
   const completePassage = passage;
   const [selected, setSelected] = useState(passage.editions[0]?.edition.slug ?? "");
-  const [showOldNorse, setShowOldNorse] = useState(false);
+  const [showOldNorse, setShowOldNorse] = useState(true);
   const active = completePassage.editions.find((entry) => entry.edition.slug === selected) ?? completePassage.editions[0];
 
   useEffect(() => {
-    if (!active?.passage.old_norse_lines?.length) setShowOldNorse(false);
+    setShowOldNorse(Boolean(active?.passage.old_norse_lines?.length));
   }, [active]);
 
   if (!active) return null;

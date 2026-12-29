@@ -22,7 +22,7 @@ const readingNotes: Record<string, string> = {
   "hollander-1928":
     "The original 1928 English translation. The archive is awaiting a verified copy of that printing, not Hollander’s later revised text.",
   "pettit-2023":
-    "A modern dual-language English and Old Norse edition released under CC BY-NC 4.0. Read the publisher’s edition while the archive checks its transcription for noncommercial use.",
+    "A modern dual-language English and Old Norse edition released under CC BY-NC 4.0. All 164 stanzas are available side by side, with the editor’s stanza notes and links to the publisher (noncommercial use only).",
   "crawford-permission-pending":
     "A modern copyrighted English translation. The archive provides bibliographic information and an official source link but does not reproduce the text.",
 };
@@ -32,6 +32,7 @@ function availabilityText(
   stanzaCount: number,
 ) {
   if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas`;
+  if (edition.slug === "pettit-2023") return "Read at the publisher (noncommercial license)";
   if (edition.licenseStatus === "permission_required") return "Edition information";
   if (edition.enabled && edition.fullTextDisplayAllowed) return "Pending source verification";
   return "Edition information";
