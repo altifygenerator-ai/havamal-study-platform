@@ -18,9 +18,9 @@
     "fullTextDisplayAllowed": true,
     "quoteCardExportAllowed": true,
     "downloadableExportAllowed": true,
-    "sourceNotes": "All 165 printed stanzas are transcribed from Project Gutenberg ebook 73533, including editorial brackets, gaps, caesuras, and the numbered stanza notes. Digital transcription checked; independent page-image collation remains pending.",
+    "sourceNotes": "All 165 numbered stanzas from Project Gutenberg ebook 73533 compared with the 1923 printing (pp. 29–67): 722 verse lines containing letters, editorial gap lines, and 61 printed notes. The original introduction (pp. 28–29) is included. Six previously incomplete notes were restored; identified OCR discrepancies were checked against page images. Line wrapping, spacing and typography are normalized; not a diplomatic typesetting reproduction.",
     "dateLastVerified": "2026-12-28",
-    "verifiedBy": "Digital source transcription audit",
+    "verifiedBy": "Original-print OCR and page-image collation; complete digital notes",
     "enabled": true
   },
   {
@@ -40,9 +40,9 @@
     "fullTextDisplayAllowed": true,
     "quoteCardExportAllowed": true,
     "downloadableExportAllowed": true,
-    "sourceNotes": "All 166 numbered passages and linked notes from the 1906 Norrœna Society reprint of Thorpe’s 1866 translation. This digital edition presents the verses as paragraphs; the 1866 first printing has not been fully collated. First printing: archive.org/details/eddasmundarhinns00lond.",
+    "sourceNotes": "All 166 numbered stanzas and 14 notes from the 1906 Norrœna Society reprint of Thorpe’s 1866 translation. All stanzas were compared with the 1866 first printing (pp. 36–55), with print-page references, 17 first-print notes and selected verified differences supplied separately. The reprint’s readings have not been silently replaced. A complete first-print transcription preserving original spelling, punctuation and verse layout is still pending.",
     "dateLastVerified": "2026-12-28",
-    "verifiedBy": "Digital source transcription audit",
+    "verifiedBy": "Reprint and original-print stanza collation with page-image comparison",
     "enabled": true
   },
   {
