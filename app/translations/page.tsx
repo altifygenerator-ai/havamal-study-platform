@@ -18,7 +18,7 @@ const readingNotes: Record<string, string> = {
   "thorpe-1866":
     "Thorpe’s 1866 translation, presented here from the 1906 reprint. His stanza divisions differ in places from other editions.",
   "bray-1908":
-    "A public-domain 1908 edition with English translation and Old Norse text, useful for readers who want the translation beside the original language.",
+    "Bray’s 1908 English translation, checked against the original printing. The facing Old Norse text and printed notes are available in the scan; their transcription is still pending.",
   "hollander-1928":
     "The original 1928 English translation. The archive is awaiting a verified copy of that printing, not Hollander’s later revised text.",
   "pettit-2023":
@@ -31,7 +31,7 @@ function availabilityText(
   edition: (typeof editionRegistry)[number],
   stanzaCount: number,
 ) {
-  if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas`;
+  if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas${edition.slug === "bray-1908" ? " (English)" : ""}`;
   if (edition.slug === "pettit-2023") return "Read at the publisher (noncommercial license)";
   if (edition.licenseStatus === "permission_required") return "Edition information";
   if (edition.enabled && edition.fullTextDisplayAllowed) return "Pending source verification";
