@@ -76,7 +76,7 @@ export default async function Page() {
                   <td>{stanzaCount ? `${stanzaCount} stanzas${edition.language === "Old Norse" ? " (Old Norse)" : edition.slug === "bray-1908" || edition.slug === "pettit-2023" ? " (both languages)" : ""}` : "Not included"}</td>
                   <td>
                     {manifest
-                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : edition.slug === "bray-1908" && stanzaCount ? "English, Old Norse and printed notes collated with 1908 scan; historical introduction included." : edition.slug === "bugge-1867" && stanzaCount ? "Digital text compared line-by-line with two 1867 scans; full typographic and apparatus review pending." : verificationLabels[manifest.acquisitionStatus]
+                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : edition.slug === "bray-1908" && stanzaCount ? "English, Old Norse and printed notes collated with 1908 scan; historical introduction included." : edition.slug === "bugge-1867" && stanzaCount ? "Digital text compared line-by-line with two 1867 scans; full typographic and apparatus review pending." : edition.slug === "bellows-1923" && stanzaCount ? "1923 printed text, notes and introduction collated; missing note readings restored." : edition.slug === "thorpe-1866" && stanzaCount ? "1906 reprint compared with 1866; first-print page references, notes and selected variants are separate." : verificationLabels[manifest.acquisitionStatus]
                       : "Edition overview"}
                   </td>
                   <td>{edition.licenseName}</td>
@@ -84,8 +84,8 @@ export default async function Page() {
                     <a href={manifest?.verificationUrl || edition.sourceLocation}>
                       Open source ↗
                     </a>
-                    {edition.slug === "bellows-1923" ? <small><a href="https://archive.org/details/poeticedda00belluoft">1923 printing scan</a></small> : null}
-                    {edition.slug === "thorpe-1866" ? <small><a href="https://archive.org/details/eddasmundarhinns00lond">1866 first printing scan</a></small> : null}
+                    {edition.slug === "bellows-1923" ? <small><a href="https://www.gutenberg.org/ebooks/73533">Digital transcription (Gutenberg)</a></small> : null}
+                    {edition.slug === "thorpe-1866" ? <small><a href="https://www.gutenberg.org/ebooks/14726">1906 reprint (Gutenberg)</a></small> : null}
                   </td>
                 </tr>
               );
