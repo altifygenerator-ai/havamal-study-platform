@@ -13,6 +13,7 @@ export const revalidate = 86_400;
 const CONTENT_RELEASE = new Date("2026-12-09T00:00:00.000Z");
 
 const STUDY_RELEASE = new Date("2026-12-29T01:00:00.000Z");
+const PRINT_COLLATION_RELEASE = new Date("2026-12-29T01:52:00.000Z");
 const UPDATED_CORE_ROUTES = new Set(["/", "/havamal", "/havamal/overview", "/compare", "/quote-maker", "/methodology", "/translations", "/sources", "/free-editions", "/editions", "/havamal/old-norse"]);
 
 const CORE_ROUTES = [
@@ -48,11 +49,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
     ...CORE_ROUTES.map((path) => ({
       url: absoluteUrl(path),
-      lastModified: UPDATED_CORE_ROUTES.has(path) ? STUDY_RELEASE : CONTENT_RELEASE,
+      lastModified: path === "/sources" || path === "/editions" ? PRINT_COLLATION_RELEASE : UPDATED_CORE_ROUTES.has(path) ? STUDY_RELEASE : CONTENT_RELEASE,
     })),
     ...passages.map((passage) => ({
       url: absoluteUrl(`/havamal/stanza/${passage.slug}`),
-      lastModified: STUDY_RELEASE,
+      lastModified: PRINT_COLLATION_RELEASE,
     })),
     ...themeRegistry
       .filter((theme) => themeSlugs.has(theme.slug))
@@ -68,7 +69,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       )
       .map((edition) => ({
         url: absoluteUrl(`/editions/${edition.slug}`),
-        lastModified: ["bugge-1867", "bray-1908", "pettit-2023"].includes(edition.slug) ? STUDY_RELEASE : CONTENT_RELEASE,
+        lastModified: ["bellows-1923", "thorpe-1866"].includes(edition.slug) ? PRINT_COLLATION_RELEASE : ["bugge-1867", "bray-1908", "pettit-2023"].includes(edition.slug) ? STUDY_RELEASE : CONTENT_RELEASE,
       })),
     ...starterGuides
       .filter((guide) => guide.passageSlugs.some((slug) => passageSlugs.has(slug)))

@@ -43,6 +43,7 @@ export interface SourcePassage {
   text_italic_spans?: Array<Array<[number, number]>>;
   prose_note?: string | null;
   footnotes: string[];
+  first_print?: { year: number; page: string; reference: string; notes?: Array<{ page: string; number: string; text: string; reference: string }>; variant?: string };
   source_page?: string | null;
   source_reference: string;
   old_norse_source_reference?: string;

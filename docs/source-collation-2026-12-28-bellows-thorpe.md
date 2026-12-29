@@ -1,0 +1,23 @@
+# Bellows and Thorpe print comparison — 28 December 2026
+
+## Bellows (1923)
+
+- First edition: Henry Adams Bellows, *The Poetic Edda*, American-Scandinavian Foundation, New York, 1923, printed pp. 28–67. Scan: https://archive.org/details/poeticedda00belluoft . Digital reading transcription: https://www.gutenberg.org/ebooks/73533 .
+- Scan SHA-256: 7b9345bbe863603ddd0aca44e14aa511673a9baf6b663d51229c1df8ec7d80d0 .
+- Checked all 165 printed stanzas, 730 verse lines (722 containing letters; 8 gap-only lines). Comparing the letters with page-specific PDF OCR after removing punctuation, spacing and combining accents gives 708 exact line matches; all 14 mismatches were inspected on the page images and the existing reading confirmed. This check does not certify every punctuation mark, caesura, letter case or layout mark. The original section dividers are not stanzas.
+- Compared 61 existing notes against the digital transcription and original print OCR, reviewing the differing print pages. Restored the alternative readings in notes 65, 79, 87, 102, 133 and 147 and trailing prose in note 102, all checked in the print images. The source's combined notes at 55–56 and 73–74 retain their scope; stanza 138's note refers to stanza 111 (not Roman numeral III). Some words in the scan of pp. 50–51 are damaged; the digital reading is retained there rather than inventing missing letters.
+- Included all six paragraphs of Bellows's introductory note, pp. 28–29, checked against the scans. It is historical commentary, not a statement of current scholarly consensus.
+- All 165 passages now link to their specific first-print pages as well as the electronic text. Corpus checksum d2df790d0f4e94f07167a08b84af99f0b2915915a325e480cd9757f9174cdf2a; first-print map checksum 94cb1f4a40751388c7b163eb7e9bc81c40c7e1f49a621ace006af170cbec3c6c; introduction checksum e43b4f6c344e94a0ecae08b90e1efc994f2f75e3a18d61545a511dfab6715c80.
+
+## Thorpe (1866 first print versus 1906 reprint)
+
+- First printing: Benjamin Thorpe, *Edda Sæmundar hinns frôða*, London: Trübner & Co., 1866, pp. 36–55. Scan https://archive.org/details/eddasmundarhinns00lond . The archive text is still the 1906 Norrœna Society reprint (https://www.gutenberg.org/ebooks/14726). Do not label its paragraph formatting or altered readings as an exact first-print transcription.
+- Scan SHA-256: f629aac245b58bca731352899649fb82d9b19d6b7ed582149e6180762db03ca4.
+- Extracted page-ordered OCR of each of 166 first-print stanzas, removing page heads and notes and resolving misread stanza numbers. Compared with reading text without punctuation, spacing, combining accents or bracketed note numbers; 138 match exactly, 164/166 at least 95% character similarity, all 166 above 90%. All 28 non-exact records reviewed on original page images. Many differences are OCR or the narrow-column continuation brackets. Orthography, printed punctuation, and line layout still need character-level review.
+- Two significant verified wording differences: stanza 58 first print **life**, reprint **wife**; stanza 152 first print **I see a shot**, reprint **if I see a shot**. First-print gap marks at 73 and 149 also differ from the reading transcription. All four are shown separately. Do not conjecture which variant the translator intended.
+- Transcribed all 17 first-print notes and their printed page-local numbers, with direct links. Notes 13, 49 and 105 are absent from the 1906 digital reprint; others contain spelling, attributions or citations omitted/altered in the later text. The original notes are displayed separately from those 14 notes of the reprint. Layout, small capitals and superscripts are normalized.
+- Linked all 166 stanzas to their corresponding first-print pages without changing the canonical map, reprint text or page numbering. Reprint corpus checksum unchanged (93dc453b91a26e25195417bf4a730a95dd3e93c12b121eb9048026dc96550f75); first-print reference and note checksum 4a92ab04069be52c6eb30549063c82911ed8bf6c435bbabf94c4bda15d916cc5.
+- Outstanding: standalone faithful 1866 reading text with spellings, original punctuation and verse subdivisions, independently collated character-by-character; comprehensive table of typographic variants. Keep original and reprint separately identified.
+
+## Next pass
+Hollander's original 1928 first edition remains a source acquisition issue. Do not substitute his revised edition. Then finish Bugge's apparatus and prepare a separately referenced Codex Regius manuscript reading. Retain the canonical passage URLs; avoid generating duplicate indexed pages for variants. Both historic introductions are clearly identified in their edition pages, with direct access from the reading view.
