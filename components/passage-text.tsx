@@ -56,6 +56,7 @@ export function PassageText({
         <span><a href={passage.source_reference}>{passage.old_norse_source_reference ? "English source" : "Source"}</a>{passage.old_norse_source_reference ? <>{" · "}<a href={passage.old_norse_source_reference}>Old Norse source</a></> : null}{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
         {edition.licenseStatus === "licensed" ? <small>{edition.attributionText}</small> : null}
       </footer>
+      {edition.slug === "bray-1908" ? <p className="muted">For Bray’s Old Norse and printed notes, consult the <a href={passage.source_reference}>1908 page scan</a>.</p> : null}
       {passage.footnotes.length ? (
         <details className="manuscript-note">
           <summary>Notes from the published edition</summary>
