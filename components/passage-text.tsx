@@ -1,8 +1,9 @@
+import { Fragment } from "react";
 import type { EditionRegistryEntry, SourcePassage } from "@/lib/types";
 
 function MarkedLine({ line, spans }: { line: string; spans?: Array<[number, number]> }) {
   if (!spans?.length) return <>{line}</>;
-  const parts = spans.map(([start, end], index) => <em key={index} style={{fontStyle: "normal"}}>{line.slice(index ? spans[index - 1][1] : 0, start)}<em>{line.slice(start, end)}</em></em>);
+  const parts = spans.map(([start, end], index) => <Fragment key={index}>{line.slice(index ? spans[index - 1][1] : 0, start)}<em>{line.slice(start, end)}</em></Fragment>);
   return <>{parts}{line.slice(spans[spans.length - 1][1])}</>;
 }
 
