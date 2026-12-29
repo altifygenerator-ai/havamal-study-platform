@@ -22,7 +22,7 @@ export default function Page() {
 
       <h2>Choosing a text</h2>
       <p>
-        Every translation is tied to a named publication and a traceable source. Public
+        Every text is tied to a named publication and a traceable source. Public
         domain and openly licensed editions may be reproduced when their wording and
         attribution can be checked. Copyrighted translations are not copied without
         permission.
@@ -56,7 +56,7 @@ export default function Page() {
       <p>
         Old Norse is shown only when it comes from an edition that may legally be displayed.
         Its spelling, punctuation, characters, and line divisions remain those of the
-        chosen edition. Pettit’s normalized Old Norse is an edited reading text, not a diplomatic rendering of the Codex Regius. Both languages were checked against the publisher’s PDF at the word level; the publisher’s HTML supplies punctuation, notes, and line divisions.
+        chosen edition. Pettit’s normalized Old Norse is an edited reading text, not a diplomatic rendering of the Codex Regius. Both languages were checked against the publisher’s PDF at the word level; the publisher’s HTML supplies punctuation, notes, and line divisions. Bugge’s 1867 manuscript-based text retains his spelling and italicized abbreviation expansions. Bray’s 1908 facing text and notes have been checked against the printed edition at reading-text level; neither is claimed to be a character-perfect diplomatic transcription.
       </p>
 
       <h2>Notes and discussion</h2>
