@@ -56,7 +56,7 @@ export default function Page() {
       <p>
         Old Norse is shown only when it comes from an edition that may legally be displayed.
         Its spelling, punctuation, characters, and line divisions remain those of the
-        chosen edition.
+        chosen edition. Pettit’s normalized Old Norse is an edited reading text, not a diplomatic rendering of the Codex Regius. Both languages were checked against the publisher’s PDF at the word level; the publisher’s HTML supplies punctuation, notes, and line divisions.
       </p>
 
       <h2>Notes and discussion</h2>
