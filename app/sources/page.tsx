@@ -15,7 +15,7 @@ export const metadata = createMetadata({
 export const revalidate = 43_200;
 
 const verificationLabels: Record<SourceManifest["acquisitionStatus"], string> = {
-  bundled_verified: "Complete digital text; compared with original-print OCR",
+  bundled_verified: "Complete named digital text",
   bundled_partial: "Reviewed sample; complete registered source used when available",
   ready_to_fetch: "Registered public-domain source",
   manual_review_required: "Withheld pending edition verification",
@@ -76,7 +76,7 @@ export default async function Page() {
                   <td>{stanzaCount ? `${stanzaCount} stanzas` : "Not included"}</td>
                   <td>
                     {manifest
-                      ? verificationLabels[manifest.acquisitionStatus]
+                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : verificationLabels[manifest.acquisitionStatus]
                       : "Edition overview"}
                   </td>
                   <td>{edition.licenseName}</td>
@@ -94,6 +94,11 @@ export default async function Page() {
         </table>
       </div>
 
+      <section className="manuscript-note">
+        <h2>Manuscript and edited Old Norse</h2>
+        <p>The main surviving medieval witness to Hávamál is the Codex Regius of the Poetic Edda (GKS 2365 4to). The Old Norse text presented here follows Edward Pettit’s normalized edition, not a literal transcription of the manuscript.</p>
+        <p><a href="https://eae.ku.dk/q?p=eae">Electronic edition of the Eddic poems (University of Copenhagen)</a></p>
+      </section>
       <section className="manuscript-notice">
         <div className="section-kicker">Why editions stay separate</div>
         <p>
