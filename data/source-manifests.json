@@ -50,14 +50,14 @@
   {
     "editionSlug": "pettit-2023",
     "outputFile": "pettit-havamal.json",
-    "acquisitionStatus": "manual_review_required",
+    "acquisitionStatus": "bundled_verified",
     "expectedStanzaCount": 164,
-    "sourceUrl": "https://books.openbookpublishers.com/10.11647/obp.0308.xml.zip",
-    "verificationUrl": "https://www.openbookpublishers.com/books/10.11647/obp.0308/chapters/10.11647/obp.0308.02",
+    "sourceUrl": "https://books.openbookpublishers.com/10.11647/obp.0308/ch2.xhtml",
+    "verificationUrl": "https://books.openbookpublishers.com/10.11647/obp.0308.02.pdf",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
     "parser": "pettit-obp",
     "autoPublish": false,
-    "notes": "The publisher’s 2023 dual-language edition is identified, but its English, Old Norse, notes, and numbering have not been verified for import. Read the publisher’s edition in the meantime. The CC BY-NC license requires noncommercial use."
+    "notes": "Complete 164-stanza dual-language text from the publisher's HTML; each English and normalized Old Norse stanza was checked against the publisher's PDF. Stanza-linked notes retained. This is Pettit's edited Old Norse text, not a diplomatic manuscript transcription. CC BY-NC 4.0: noncommercial use only."
   },
   {
     "editionSlug": "crawford-permission-pending",
