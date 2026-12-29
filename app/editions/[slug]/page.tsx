@@ -137,7 +137,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </div>
 
       {edition.sourceNotes ? <p className="manuscript-note">{edition.sourceNotes}</p> : null}
-      {source?.editorial_commentary ? <p><a href="#commentary">Read the editor’s original introduction to Hávamál →</a></p> : null}
+      {source?.editorial_commentary ? <p><a href="#commentary">Read the original introduction to Hávamál →</a></p> : null}
       <h2 className="rule-heading">Stanzas in this edition</h2>
       {passages.length ? (
         <div className="passage-index">
@@ -195,8 +195,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {source?.editorial_commentary ? (
         <section id="commentary" className="manuscript-note">
           <h2>{source.editorial_commentary.title}</h2>
-          <p><strong>Olive Bray, 1908 · Introduction, pp. {source.editorial_commentary.source_page}</strong></p>
-          <p>This is Bray’s historical commentary, not part of the poem. Its interpretations and terminology reflect scholarship of her time and are not necessarily accepted today. <a href={source.editorial_commentary.source_reference}>Read the original printing.</a></p>
+          <p><strong>{edition.translator ?? edition.editor}, {edition.publicationYear} · Introduction, pp. {source.editorial_commentary.source_page}</strong></p>
+          <p>This is historical commentary from the named edition, not part of the poem. Its interpretations and terminology reflect scholarship of its time and are not necessarily accepted today. <a href={source.editorial_commentary.source_reference}>Read the original printing.</a></p>
           {source.editorial_commentary.paragraphs.map((paragraph, index) => <p key={index} style={{whiteSpace: "pre-line"}}>{paragraph}</p>)}
         </section>
       ) : null}
