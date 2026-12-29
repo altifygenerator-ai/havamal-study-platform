@@ -26,22 +26,22 @@
   {
     "editionSlug": "bray-1908",
     "outputFile": "bray-havamal.json",
-    "acquisitionStatus": "manual_review_required",
+    "acquisitionStatus": "bundled_verified",
     "expectedStanzaCount": 164,
-    "sourceUrl": "https://wevikings.com/library/havamal/olive-bray-1908/",
+    "sourceUrl": "https://archive.org/details/elderorpoeticedd01brayuoft",
     "verificationUrl": "https://archive.org/details/elderorpoeticedd01brayuoft",
     "licenseUrl": "https://creativecommons.org/public-domain/mark/1.0/",
     "parser": "bray-wevikings",
     "autoPublish": false,
-    "notes": "English and Old Norse are withheld pending comparison with the facing pages of the 1908 printing. Earlier web imports included mixed-language and transcription errors."
+    "notes": "All 164 English stanzas checked at word level against the OCR of the 1908 Viking Club printing (pp. 61–111); discrepancies checked against page images. Spacing and some typography are normalized. Bray’s facing Old Norse and printed notes have not yet been transcribed and verified; consult the linked original pages for those."
   },
   {
     "editionSlug": "hollander-1928",
     "outputFile": "hollander-havamal.json",
     "acquisitionStatus": "manual_review_required",
     "expectedStanzaCount": 165,
-    "sourceUrl": "https://wevikings.com/library/havamal/lee-m-hollander-1928/",
-    "verificationUrl": "https://wevikings.com/library/havamal/lee-m-hollander-1928/",
+    "sourceUrl": "https://books.google.com/books/about/The_Poetic_Edda.html?id=8Z6Q0AEACAAJ",
+    "verificationUrl": "https://books.google.com/books/about/The_Poetic_Edda.html?id=8Z6Q0AEACAAJ",
     "licenseUrl": "https://blogs.loc.gov/copyright/2024/01/lifecycle-of-copyright-1928-works-in-the-public-domain/",
     "parser": "hollander-wevikings",
     "autoPublish": false,
