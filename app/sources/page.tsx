@@ -97,6 +97,7 @@ export default async function Page() {
       <section className="manuscript-note">
         <h2>Manuscript and edited Old Norse</h2>
         <p>The main surviving medieval witness to Hávamál is the Codex Regius of the Poetic Edda (GKS 2365 4to). The Old Norse text presented here follows Edward Pettit’s normalized edition, not a literal transcription of the manuscript.</p>
+        <p><a href="https://handrit.is/manuscript/view/is/GKS04-2365/0#mode/2up">Codex Regius manuscript facsimile (Handrit.is)</a></p>
         <p><a href="https://eae.ku.dk/q?p=eae">Electronic edition of the Eddic poems (University of Copenhagen)</a></p>
       </section>
       <section className="manuscript-notice">
