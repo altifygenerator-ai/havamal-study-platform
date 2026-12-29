@@ -13,6 +13,7 @@ let failed = false;
 const seenVerified = new Set();
 const sourceChecks = {
   "bellows-1923": { count: 165, notes: 61, digest: "7054b34e3b9f81a847aecaaa5d44233f2fa1f84ee3532c7b97de81d82b871ebb" },
+  "bray-1908": { count: 164, notes: 0, digest: "b1d437e168f3e51472a7e7d1ec0a8d5cc955eb86ce5af76b6a4cab13a8cb6e8b" },
   "pettit-2023": { count: 164, notes: 255, bilingual: true, digest: "53a927f02220ed09dac59165a1a5bc95376c73ba3566a2180a3489fde4ccc65b" },
   "thorpe-1866": { count: 166, notes: 14, digest: "93dc453b91a26e25195417bf4a730a95dd3e93c12b121eb9048026dc96550f75" },
 };
