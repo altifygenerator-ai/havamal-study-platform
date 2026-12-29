@@ -26,14 +26,14 @@
   {
     "editionSlug": "bray-1908",
     "outputFile": "bray-havamal.json",
-    "acquisitionStatus": "manual_review_required",
+    "acquisitionStatus": "bundled_verified",
     "expectedStanzaCount": 164,
-    "sourceUrl": "https://wevikings.com/library/havamal/olive-bray-1908/",
+    "sourceUrl": "https://archive.org/details/elderorpoeticedd01brayuoft",
     "verificationUrl": "https://archive.org/details/elderorpoeticedd01brayuoft",
     "licenseUrl": "https://creativecommons.org/public-domain/mark/1.0/",
     "parser": "bray-wevikings",
     "autoPublish": false,
-    "notes": "English and Old Norse are withheld pending comparison with the facing pages of the 1908 printing. Earlier web imports included mixed-language and transcription errors."
+    "notes": "All 164 English stanzas checked at word level against the OCR of the 1908 Viking Club printing (pp. 61–111); discrepancies checked against page images. Spacing and some typography are normalized. Bray’s facing Old Norse and printed notes have not yet been transcribed and verified; consult the linked original pages for those."
   },
   {
     "editionSlug": "hollander-1928",
