@@ -134,7 +134,7 @@ export default async function Page({
         text: editionPassage.text_lines.join("\n"),
         inLanguage: edition.language.toLowerCase().includes("english")
           ? "en"
-          : undefined,
+          : "non",
         translator: edition.translator
           ? { "@type": "Person", name: edition.translator }
           : undefined,
@@ -158,7 +158,7 @@ export default async function Page({
         <p>
           {translator} · {primary.edition.publicationYear}
           {passage.editions.length > 1
-            ? ` · ${passage.editions.length} aligned translations`
+            ? ` · ${passage.editions.length} aligned editions`
             : ""}
         </p>
       </header>
@@ -189,7 +189,7 @@ export default async function Page({
           <section className="source-panel">
             <div className="section-kicker">Source</div>
             <h2>{primary.edition.editionTitle}</h2>
-            <p><Link href="/sources">Source verification status</Link>{" · "}<Link href={`/editions/${primary.edition.slug}`}>Edition record</Link></p>
+            <p><Link href="/havamal/old-norse">Old Norse editions</Link>{" · "}<Link href="/sources">Source verification status</Link>{" · "}<Link href={`/editions/${primary.edition.slug}`}>Edition record</Link></p>
             <p>{primary.edition.attributionText}</p>
             <dl>
               <dt>Translator or editor</dt>
