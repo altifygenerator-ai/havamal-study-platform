@@ -18,7 +18,8 @@ const readingNotes: Record<string, string> = {
   "thorpe-1866":
     "Thorpe’s 1866 translation, presented here from the 1906 reprint. His stanza divisions differ in places from other editions.",
   "bray-1908":
-    "Bray’s 1908 English translation, checked against the original printing. The facing Old Norse text and printed notes are available in the scan; their transcription is still pending.",
+    "Bray’s 1908 English translation and facing Old Norse. Her printed notes and original introduction are included.",
+  "bugge-1867": "Bugge’s manuscript-based Old Norse text from 1867, with expanded abbreviations marked in italics. It is not an English translation.",
   "hollander-1928":
     "The original 1928 English translation. The archive is awaiting a verified copy of that printing, not Hollander’s later revised text.",
   "pettit-2023":
@@ -31,7 +32,7 @@ function availabilityText(
   edition: (typeof editionRegistry)[number],
   stanzaCount: number,
 ) {
-  if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas${edition.slug === "bray-1908" ? " (English)" : ""}`;
+  if (stanzaCount > 0) return `Read in the archive · ${stanzaCount} stanzas${edition.language === "Old Norse" ? " (Old Norse)" : ""}`;
   if (edition.slug === "pettit-2023") return "Read at the publisher (noncommercial license)";
   if (edition.licenseStatus === "permission_required") return "Edition information";
   if (edition.enabled && edition.fullTextDisplayAllowed) return "Pending source verification";
@@ -75,7 +76,7 @@ export default async function Page() {
           same sequence.
         </p>
         <p>
-          <Link href="/compare">Open the translation comparison tool →</Link>
+          <Link href="/compare">Open the edition comparison tool →</Link>{" · "}<Link href="/havamal/old-norse">Read the Old Norse texts →</Link>
         </p>
       </section>
 

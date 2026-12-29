@@ -14,7 +14,7 @@ export async function generateMetadata({
   const { passage } = await searchParams;
 
   return createMetadata({
-    title: "Compare Hávamál Translations",
+    title: "Compare Hávamál Translations and Old Norse Texts",
     description:
       "Compare Hávamál stanzas across available English translations and Old Norse texts while preserving each edition’s wording and numbering.",
     path: "/compare",
@@ -35,7 +35,7 @@ export default async function Page({
   return (
     <div className="page-shell">
       <header className="page-heading">
-        <h1>Compare translations</h1>
+        <h1>Compare editions</h1>
         <p>Choose a passage and place up to four editions beside one another.</p>
       </header>
       <CompareTool passages={corpus.passages} initialSlug={passage} />

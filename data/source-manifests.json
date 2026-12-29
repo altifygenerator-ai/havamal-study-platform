@@ -33,7 +33,7 @@
     "licenseUrl": "https://creativecommons.org/public-domain/mark/1.0/",
     "parser": "bray-wevikings",
     "autoPublish": false,
-    "notes": "All 164 English stanzas checked at word level against the OCR of the 1908 Viking Club printing (pp. 61–111); discrepancies checked against page images. Spacing and some typography are normalized. Bray’s facing Old Norse and printed notes have not yet been transcribed and verified; consult the linked original pages for those."
+    "notes": "All 164 English and 164 Old Norse stanzas from the 1908 Viking Club edition, collated against the print OCR and checked at identified discrepancies against the scanned pages. Printed stanza notes and Bray’s introduction on Hávamál (pp. xxv–xxxii) are included as historical commentary. Spacing, type and note layout are normalized; a full letter-by-letter collation remains pending."
   },
   {
     "editionSlug": "hollander-1928",
@@ -58,6 +58,18 @@
     "parser": "pettit-obp",
     "autoPublish": false,
     "notes": "Complete 164-stanza dual-language text from the publisher's HTML; each English and normalized Old Norse stanza was checked against the publisher's PDF. Stanza-linked notes retained. This is Pettit's edited Old Norse text, not a diplomatic manuscript transcription. CC BY-NC 4.0: noncommercial use only."
+  },
+  {
+    "editionSlug": "bugge-1867",
+    "outputFile": "bugge-havamal.json",
+    "acquisitionStatus": "bundled_verified",
+    "expectedStanzaCount": 164,
+    "sourceUrl": "https://etext.old.no/Bugge/havamal.html",
+    "verificationUrl": "https://archive.org/details/norroenfornkvae00bugggoog",
+    "licenseUrl": "https://creativecommons.org/public-domain/mark/1.0/",
+    "parser": "none",
+    "autoPublish": false,
+    "notes": "All 164 stanzas from the named digital transcription, checked line-by-line against OCR from two scans of the 1867 printing, with low-confidence matches checked against page images. Bugge’s spellings and italicized expansions are retained. This is an edited manuscript-based transcription, not the manuscript itself; full character-by-character typography and the Danish critical apparatus remain to be checked. Consult the printed page for variant readings."
   },
   {
     "editionSlug": "crawford-permission-pending",

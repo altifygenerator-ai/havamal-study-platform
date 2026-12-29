@@ -12,13 +12,14 @@ export const revalidate = 86_400;
 // every request.
 const CONTENT_RELEASE = new Date("2026-12-09T00:00:00.000Z");
 
-const STUDY_RELEASE = new Date("2026-12-27T00:00:00.000Z");
-const UPDATED_CORE_ROUTES = new Set(["/", "/havamal", "/havamal/overview", "/compare", "/quote-maker", "/methodology"]);
+const STUDY_RELEASE = new Date("2026-12-29T01:00:00.000Z");
+const UPDATED_CORE_ROUTES = new Set(["/", "/havamal", "/havamal/overview", "/compare", "/quote-maker", "/methodology", "/translations", "/sources", "/free-editions", "/editions", "/havamal/old-norse"]);
 
 const CORE_ROUTES = [
   "/",
   "/havamal",
   "/havamal/overview",
+  "/havamal/old-norse",
   "/compare",
   "/quote-maker",
   "/themes",
@@ -67,7 +68,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       )
       .map((edition) => ({
         url: absoluteUrl(`/editions/${edition.slug}`),
-        lastModified: CONTENT_RELEASE,
+        lastModified: ["bugge-1867", "bray-1908", "pettit-2023"].includes(edition.slug) ? STUDY_RELEASE : CONTENT_RELEASE,
       })),
     ...starterGuides
       .filter((guide) => guide.passageSlugs.some((slug) => passageSlugs.has(slug)))

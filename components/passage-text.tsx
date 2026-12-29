@@ -1,4 +1,11 @@
+import { Fragment } from "react";
 import type { EditionRegistryEntry, SourcePassage } from "@/lib/types";
+
+function MarkedLine({ line, spans }: { line: string; spans?: Array<[number, number]> }) {
+  if (!spans?.length) return <>{line}</>;
+  const parts = spans.map(([start, end], index) => <Fragment key={index}>{line.slice(index ? spans[index - 1][1] : 0, start)}<em>{line.slice(start, end)}</em></Fragment>);
+  return <>{parts}{line.slice(spans[spans.length - 1][1])}</>;
+}
 
 export function PassageText({
   edition,
@@ -44,7 +51,7 @@ export function PassageText({
       ) : (
         <blockquote lang={edition.language === "Old Norse" ? "non" : "en"}>
           {passage.text_lines.map((line, index) => (
-            <span key={`${index}-${line}`}>{line}</span>
+            <span key={`${index}-${line}`}><MarkedLine line={line} spans={passage.text_italic_spans?.[index]} /></span>
           ))}
         </blockquote>
       )}
@@ -56,7 +63,9 @@ export function PassageText({
         <span><a href={passage.source_reference}>{passage.old_norse_source_reference ? "English source" : "Source"}</a>{passage.old_norse_source_reference ? <>{" · "}<a href={passage.old_norse_source_reference}>Old Norse source</a></> : null}{" · "}<a href={`/editions/${edition.slug}`}>Edition details</a></span>
         {edition.licenseStatus === "licensed" ? <small>{edition.attributionText}</small> : null}
       </footer>
-      {edition.slug === "bray-1908" ? <p className="muted">For Bray’s Old Norse and printed notes, consult the <a href={passage.source_reference}>1908 page scan</a>.</p> : null}
+      {edition.slug === "bugge-1867" ? <p className="muted">Italic letters mark expanded manuscript abbreviations in Bugge’s edition. See the printed page for his critical apparatus.</p> : null}
+      {edition.slug === "bray-1908" ? <p className="muted"><a href="/editions/bray-1908#commentary">Read Bray’s 1908 introduction to Hávamál</a>.</p> : null}
+      {passage.prose_note ? <p className="muted">{passage.prose_note}</p> : null}
       {passage.footnotes.length ? (
         <details className="manuscript-note">
           <summary>Notes from the published edition</summary>

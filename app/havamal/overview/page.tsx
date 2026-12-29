@@ -50,6 +50,7 @@ export default function Page() {
       <h2>Reading the poem</h2>
       <ul>
         <li><Link href="/havamal">Browse the text and its translations</Link></li>
+        <li><Link href="/havamal/old-norse">Read Hávamál in Old Norse</Link></li>
         <li><Link href="/compare">Compare editions of the same passage</Link></li>
         <li><Link href="/study/beginning-with-havamal">A first reading of the Hávamál</Link></li>
         <li><Link href="/free-editions">Free editions and scans</Link></li>

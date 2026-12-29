@@ -42,7 +42,7 @@ export default async function Page() {
       <header className="page-heading">
         <h1>Browse the Hávamál</h1>
         <p>Search by word, phrase, theme, translator, or printed stanza number.</p>
-        <p><Link href="/havamal/overview">About the poem and its manuscript</Link>{" · "}<Link href="/editions">Printed editions</Link></p>
+        <p><Link href="/havamal/overview">About the poem and its manuscript</Link>{" · "}<Link href="/editions">Printed editions</Link>{" · "}<Link href="/havamal/old-norse">Old Norse texts</Link></p>
       </header>
       <HavamalBrowser passages={corpus.passages} themes={themeRegistry} />
     </div>

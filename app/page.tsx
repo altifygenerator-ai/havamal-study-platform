@@ -108,7 +108,7 @@ export default async function HomePage() {
               Translator, publication year, source, and attribution remain attached to
               every passage.
             </p>
-            <Link href="/editions">Browse editions →</Link>
+            <Link href="/editions">Browse editions →</Link>{" · "}<Link href="/havamal/old-norse">Read Old Norse →</Link>
             <p><Link href="/havamal/overview">About the poem and its manuscript</Link></p>
           </article>
           <article className="span-5 manuscript-note">

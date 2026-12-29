@@ -64,9 +64,9 @@
     "fullTextDisplayAllowed": true,
     "quoteCardExportAllowed": true,
     "downloadableExportAllowed": true,
-    "sourceNotes": "All 164 English stanzas checked at word level against the OCR of the 1908 Viking Club printing (pp. 61–111); discrepancies checked against page images. Spacing and some typography are normalized. Bray’s facing Old Norse and printed notes have not yet been transcribed and verified; consult the linked original pages for those.",
+    "sourceNotes": "All 164 English and 164 Old Norse stanzas from the 1908 Viking Club edition, collated against the print OCR and checked at identified discrepancies against the scanned pages. Printed stanza notes and Bray’s introduction on Hávamál (pp. xxv–xxxii) are included as historical commentary. Spacing, type and note layout are normalized; a full letter-by-letter collation remains pending.",
     "dateLastVerified": "2026-12-28",
-    "verifiedBy": "1908 print OCR and discrepancy page-image collation",
+    "verifiedBy": "Original-print OCR, digital reading text and discrepancy page-image collation",
     "enabled": true
   },
   {
@@ -114,6 +114,29 @@
     "sourceNotes": "Complete 164-stanza dual-language text from the publisher's HTML; each English and normalized Old Norse stanza was checked against the publisher's PDF. Stanza-linked notes retained. This is Pettit's edited Old Norse text, not a diplomatic manuscript transcription. CC BY-NC 4.0: noncommercial use only.",
     "dateLastVerified": "2026-12-28",
     "verifiedBy": "Publisher HTML/PDF collation",
+    "enabled": true
+  },
+  {
+    "slug": "bugge-1867",
+    "workTitle": "Hávamál",
+    "editionTitle": "Norrœn Fornkvæði: Sæmundar Edda hins fróða",
+    "editor": "Sophus Bugge",
+    "publicationYear": 1867,
+    "originalPublisher": "P. T. Malling, Christiania",
+    "sourceProvider": "Tor Gjerde’s electronic transcription (etext.old.no); 1867 scans, Internet Archive",
+    "sourceLocation": "https://etext.old.no/Bugge/havamal.html",
+    "language": "Old Norse",
+    "licenseName": "Public domain",
+    "licenseStatus": "public_domain",
+    "attributionText": "Hávamál, edited by Sophus Bugge, Norrœn Fornkvæði (Christiania: P. T. Malling, 1867), pp. 43–64. Electronic transcription credited to Tor Gjerde; compared with scans of the original edition.",
+    "commercialReuseAllowed": true,
+    "noncommercialReuseAllowed": true,
+    "fullTextDisplayAllowed": true,
+    "quoteCardExportAllowed": false,
+    "downloadableExportAllowed": false,
+    "sourceNotes": "All 164 stanzas from the named digital transcription, checked line-by-line against OCR from two scans of the 1867 printing, with low-confidence matches checked against page images. Bugge’s spellings and italicized expansions are retained. This is an edited manuscript-based transcription, not the manuscript itself; full character-by-character typography and the Danish critical apparatus remain to be checked. Consult the printed page for variant readings.",
+    "dateLastVerified": "2026-12-28",
+    "verifiedBy": "Digital transcription and original-print line collation",
     "enabled": true
   },
   {

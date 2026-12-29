@@ -19,9 +19,9 @@
     "fullTextDisplayAllowed": true,
     "quoteCardExportAllowed": true,
     "downloadableExportAllowed": true,
-    "sourceNotes": "All 164 English stanzas checked at word level against the OCR of the 1908 Viking Club printing (pp. 61–111); discrepancies checked against page images. Spacing and some typography are normalized. Bray’s facing Old Norse and printed notes have not yet been transcribed and verified; consult the linked original pages for those.",
+    "sourceNotes": "All 164 English and 164 Old Norse stanzas from the 1908 Viking Club edition, collated against the print OCR and checked at identified discrepancies against the scanned pages. Printed stanza notes and Bray’s introduction on Hávamál (pp. xxv–xxxii) are included as historical commentary. Spacing, type and note layout are normalized; a full letter-by-letter collation remains pending.",
     "dateLastVerified": "2026-12-28",
-    "verifiedBy": "1908 print OCR and discrepancy page-image collation",
+    "verifiedBy": "Original-print OCR, digital reading text and discrepancy page-image collation",
     "enabled": true
   },
   "passages": [
@@ -43,8 +43,11 @@
         "within, before one on the floor."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "61",
+      "footnotes": [
+        "Hávamál.—In R No. 2; cited in Sn. E.",
+        "The High One, a name for Odin; see Grm. st. 49."
+      ],
+      "source_page": "Old Norse 60; English 61",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=149",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -52,7 +55,17 @@
         "watchfulness",
         "hospitality",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Gáttir allar,",
+        "áþr gangi fram,",
+        "umb skoþask skyli,",
+        "umb skygnask skyli;",
+        "þvít óvist es,",
+        "hvar óvinir",
+        "sitja á fleti fyrir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=148"
     },
     {
       "edition_slug": "bray-1908",
@@ -69,15 +82,24 @@
         "would seek for warmth and weal."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "63",
+      "footnotes": [
+        "2.—á bröndum, R; á brautum, paper MSS. and K. D. M."
+      ],
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "watchfulness"
-      ]
+      ],
+      "old_norse_lines": [
+        "Gefendr heilir!   gestr’s inn kominn;",
+        "hvar skal sitja sjá?",
+        "mjök es bráþr   sás á bröndum skal",
+        "síns of freista frama."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -95,14 +117,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Elds es þörf   þeims inn es kominn",
+        "auk á kné kalinn;",
+        "matar ok váþa   es manni þörf",
+        "þeims hefr of fjall farit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -120,7 +149,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -128,7 +157,14 @@
         "hospitality",
         "reputation",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vatns es þörf   þeims til verþar kömr,",
+        "þerru ok þjóþlaþar,",
+        "góþs of œþis   ef sér geta mǽtti",
+        "orþ, ok endrþögu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -146,14 +182,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vits es þörf   þeims víþa ratar,",
+        "dǽlt es heima hvat;",
+        "at augabragþi   verþr sás etki kann",
+        "auk meþ snotrum sitr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -173,7 +216,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -181,7 +224,16 @@
         "wisdom",
         "speech",
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "At hyggjandi sinni   skyli maþr hrœsinn vesa,",
+        "heldr gǽtinn at geþi;",
+        "þás horskr ok þögull   kömr heimisgarþa til,",
+        "sjaldan verþr víti vörum.",
+        "þvit óbrigþra vin   fǽr maþr aldri,",
+        "an manvit mikit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -199,7 +251,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -208,7 +260,14 @@
         "speech",
         "watchfulness",
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Enn vari gestr,   es til verþar kömr,",
+        "þunnu hljóþi þegir,",
+        "eyrum hlýþir,   en augum skoþar:",
+        "svá nýtisk fróþra hverr fyrir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -226,14 +285,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "63",
+      "source_page": "Old Norse 62; English 63",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=151",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "reputation"
-      ]
+      ],
+      "old_norse_lines": [
+        "Hinn es sǽll   es sér of getr",
+        "lof ok líknstafi;",
+        "ódǽlla er viþ þat   es maþr eiga skal",
+        "annars brjóstum í."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=150"
     },
     {
       "edition_slug": "bray-1908",
@@ -251,14 +317,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "65",
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "reputation"
-      ]
+      ],
+      "old_norse_lines": [
+        "Sá es sǽll   es sjalfir of á",
+        "lof ok vit meþan lifir,",
+        "þvít ill ráþ   hefr maþr opt þegit",
+        "annars brjóstum ór."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -276,7 +349,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "65",
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -284,7 +357,14 @@
         "wisdom",
         "travel",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Byrþi betri   berrat maþr brautu at,",
+        "an sé manvit mikit;",
+        "auþi betra   þykkir þat í ókunnum staþ,",
+        "slíkt es válaþs vera."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -302,7 +382,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "65",
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -310,7 +390,14 @@
         "wisdom",
         "travel",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Byrþi betri   berrat maþr brautu at,",
+        "an sé manvit mikit;",
+        "vegnest verra   vegra hann velli at,",
+        "an sé ofdrykkja öls."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -327,15 +414,24 @@
         "and keep a watch o'er their wits."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "65",
+      "footnotes": [
+        "12.—The strophe numbering of R is marked in brackets."
+      ],
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Esa svá gott,   sem gott kveþa,",
+        "öl alda sonum,",
+        "þvít fǽra veit,   es fleira drekkr,",
+        "síns til geþs gumi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -352,15 +448,24 @@
         "in the garths of Gunnlod below."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "65",
+      "footnotes": [
+        "13.—Gunnlod; st. 104."
+      ],
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Óminnis hegri heitir   sás of ölþrum þrumir,",
+        "hann stelr geþi guma;",
+        "þess fugls fjöþrum   ek fjötraþr vask",
+        "í garþi Gunnlaþar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -377,8 +482,10 @@
         "to call back his wits at once."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "65",
+      "footnotes": [
+        "14.—That crafty Jötun, Suttung; st. 102. The name Fjalar in the text also belongs to Thor’s famous opponent; see Hrbl., st. 26. Possibly it is here used in a general sense for any Jötun."
+      ],
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -386,7 +493,14 @@
         "wisdom",
         "drink",
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ölr ek varþ,   varþ ofrölvi",
+        "at ens fróþa Fjalars;",
+        "því’s ölþr bazt,   at aptr of heimtir",
+        "hverr sitt geþ gumi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -404,7 +518,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "65",
+      "source_page": "Old Norse 64; English 65",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=153",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -413,7 +527,14 @@
         "wisdom",
         "life-and-death",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þagalt ok hugalt   skyli þjóþans barn",
+        "ok vígdjarft vesa;",
+        "glaþr ok reifr   skyli gumna hverr",
+        "unz sinn bíþr bana."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=152"
     },
     {
       "edition_slug": "bray-1908",
@@ -431,13 +552,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ósnjallr maþr   hyggsk munu ey lifa,",
+        "ef viþ víg varask,",
+        "en elli gefr   hánum engi friþ,",
+        "þót hánum geirar gefi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -455,14 +583,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Kópir afglapi,   es til kynnis kömr,",
+        "þylsk hann umb eþa þrumir;",
+        "alt es senn,   ef hann sylg of getr,",
+        "uppi’s þá geþ guma."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -480,14 +615,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Sá einn veit   es víþa ratar",
+        "auk hefr fjölþ of farit,",
+        "hverju geþi   stýrir gumna hverr",
+        "sás vitandi ’s vits."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -505,14 +647,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Haldit maþr á keri,   drekki þó at hófi mjöþ,",
+        "mǽli þarft eþa þegi;",
+        "ókynnis þess   vár þik engi maþr,",
+        "at þú gangir snimma at sofa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -530,14 +679,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Gráþugr halr,   nema geþs viti,",
+        "etr sér aldrtrega;",
+        "opt fǽr hlǽgis,   es meþ horskum kömr,",
+        "manni heimska magi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -555,11 +711,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Hjarþir þat vitu,   nǽr þǽr heim skulu,",
+        "ok ganga þá af grasi;",
+        "en ósviþr maþr   kann ǽvagi",
+        "síns of mál maga."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -577,13 +740,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vesall maþr   ok illa skapi",
+        "hlǽr at hvívetna;",
+        "hitki hann veit,   es hann vita þyrfti,",
+        "at hann esa vamma vanr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -601,11 +771,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "67",
+      "source_page": "Old Norse 66; English 67",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=155",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ósviþr maþr   vakir of allar nǽtr",
+        "ok hyggr   at hvívetna;",
+        "þá es móþr   es at morni kömr,",
+        "allt es víl sem vas."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=154"
     },
     {
       "edition_slug": "bray-1908",
@@ -623,7 +800,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -631,7 +808,14 @@
         "friendship",
         "speech",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ósnotr maþr   hyggr sér alla vesa",
+        "viþhlǽjendr vini;",
+        "hitki hann fiþr,   þót of hann fár lesi,",
+        "ef meþ snotrum sitr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -649,14 +833,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ósnotr maþr   hyggir sér alla vesa",
+        "viþhlǽjendr vini;",
+        "þá þat fiþr,   es at þingi kömr,",
+        "at á formǽlendr fá."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -674,11 +865,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ósnotr maþr   þykkisk allt vita,",
+        "ef á sér í vá veru;",
+        "hitki hann veit,   hvat hann skal viþ kveþa,",
+        "ef hans freista firar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -698,13 +896,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ósnotr maþr,   es meþ aldir kömr,",
+        "þat es bazt at þegi;",
+        "engi þat veit,   at hann etki kann,",
+        "nema hann mǽli til mart.",
+        "Veita maþr   hinns vǽtki veit,",
+        "þót hann mǽli til mart."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -722,14 +929,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fróþr sá þykkisk   es fregna kann",
+        "ok segja et sama;",
+        "eyvitu leyna   megu ýta synir",
+        "þvís gengr of guma."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -747,13 +961,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Œrna mǽlir   sás ǽva þegir",
+        "staflausu stafi;",
+        "hraþmǽlt tunga,   nema haldendr eigi,",
+        "opt sér ógott of gelr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -771,14 +992,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "At augabragþi   skala maþr annan hafa,",
+        "þót til kynnis komi;",
+        "margr fróþr þykkisk   ef freginn esat,",
+        "ok naï þurrfjallr þruma."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -796,7 +1024,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "69",
+      "source_page": "Old Norse 68; English 69",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=157",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -804,7 +1032,14 @@
         "hospitality",
         "watchfulness",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fróþr þykkisk   sás flótta tekr",
+        "gestr at gest hǽþinn;",
+        "veita görla   sás of verþi glissir",
+        "þót meþ grömum glami."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=156"
     },
     {
       "edition_slug": "bray-1908",
@@ -822,14 +1057,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Gumnar margir   erusk gagnhollir,",
+        "en at virþi vrekask;",
+        "aldar róg   þat mun ǽ vesa,",
+        "órir gestr viþ gest."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -846,14 +1088,23 @@
         "and can ask or answer nought."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "71",
+      "footnotes": [
+        "33.—Nema, R, Dt. Hl. ; né án, B. Gv. S. G."
+      ],
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Árliga verþar   skyli maþr opt fá,",
+        "nema til kynnis komi:",
+        "sitr ok snópir,   lǽtr sem solginn sé,",
+        "ok kann fregna at föu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -871,7 +1122,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -880,7 +1131,14 @@
         "watchfulness",
         "friendship",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Afhvarf mikit   es til ills vinar",
+        "þót á brautu bui,",
+        "en til góþs vinar   liggja gagnvegir,",
+        "þót sé firr farinn."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -898,13 +1156,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ganga skal,   skala gestr vesa",
+        "ey í einum staþ;",
+        "ljúfr verþr leiþr,   ef lengi sitr",
+        "annars fletjum á."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -922,13 +1187,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Bú es betra,   þót lítit sé,",
+        "halr es heima hverr;",
+        "þót tvǽr geitr eigi   ok taugreptan sal,",
+        "þat’s þó betra an bǽn."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -946,13 +1218,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Bú es betra,   þót lítit sé,",
+        "halr es heima hverr;",
+        "blóþugt’s hjarta   þeims biþja skal",
+        "sér í mál hvert matar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -970,13 +1249,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "71",
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vápnum sínum   skala maþr velli á",
+        "feti ganga framarr,",
+        "þvít óvist’s at vita,   nǽr verþr á vegum úti",
+        "geirs of þörf guma."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -993,8 +1279,10 @@
         "but he loved reward, could he win it."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "71",
+      "footnotes": [
+        "39.—Gjöflan, G. B. Gv. Mk."
+      ],
+      "source_page": "Old Norse 70; English 71",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=159",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1002,7 +1290,14 @@
         "hospitality",
         "generosity",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fannkak mildan mann   eþa svá matargóþan,",
+        "at vǽrit þiggja þegit,",
+        "eþa síns fear   svági gjöflan,",
+        "at leiþ sé laun ef þegi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=158"
     },
     {
       "edition_slug": "bray-1908",
@@ -1020,7 +1315,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1028,7 +1323,14 @@
         "watchfulness",
         "friendship",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fear síns   es fengit hefr",
+        "skylit maþr þörf þola;",
+        "opt sparir leiþum   þats hefr ljúfum hugat,",
+        "mart gengr verr an varer."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1046,14 +1348,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vápnum ok váþum   skulu vinir gleþjask,",
+        "þat’s á sjölfum sýnst;",
+        "viþrgefendr [ok endrgefendr]   erusk vinir lengst,",
+        "ef þat bíþr at verþa vel."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1071,14 +1380,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vin sínum   skal maþr vinr vesa",
+        "ok gjalda gjöf viþ gjöf,",
+        "hlátr viþ hlátri   skyli hölþar taka,",
+        "en lausung viþ lygi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1096,13 +1412,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vin sínum   skal maþr vinr vesa,",
+        "þeim ok þess vin,",
+        "en óvinar síns   skyli engi maþr",
+        "vinar vinr vesa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1120,14 +1443,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Veiztu, ef vin átt   þanns þú vel truir,",
+        "ok vill af hánum gott geta,",
+        "geþi skalt viþ þann blanda   ok gjöfum skipta,",
+        "fara at finna opt."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1145,14 +1475,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ef átt annan   þanns þú illa truir,",
+        "vill af hánum þó gott geta,",
+        "fagrt skalt viþ þann mǽla,   en flátt hyggja",
+        "ok gjalda lausung viþ lygi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1170,7 +1507,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1178,7 +1515,14 @@
         "friendship",
         "speech",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat’s enn of þann   es þú illa truir,",
+        "ok þér’s grunr at hans geþi:",
+        "hlǽja skalt viþ þeim   ok of hug mǽla,",
+        "glík skulu gjöld gjöfum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1196,14 +1540,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "73",
+      "source_page": "Old Norse 72; English 73",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=161",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "travel",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ungr vask forþum,   fór ek einn saman,",
+        "þá varþk villr vega;",
+        "auþugr þóttumk   es ek annan fann:",
+        "maþr es manns gaman."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=160"
     },
     {
       "edition_slug": "bray-1908",
@@ -1221,13 +1572,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "75",
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Mildir, frǽknir   menn bazt lifa,",
+        "sjaldan sút ala,",
+        "en ósnjallr maþr   uggir hotvetna,",
+        "sýtir ǽ glöggr viþ gjöfum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1244,14 +1602,23 @@
         "'tis the naked who suffer shame!"
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "75",
+      "footnotes": [
+        "49.—Two land-marks, so V. explains two tree-men."
+      ],
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Váþir mínar   gaf ek velli at",
+        "tveim trémönnum;",
+        "rekkar þat þóttusk   es þeir ript höfþu:",
+        "neiss es nökkviþr halr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1268,14 +1635,23 @@
         "for what should he longer live?"
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "75",
+      "footnotes": [
+        "50.—On the hill or in the open. Icelandic þorp has this meaning, beside the more common one of hamlet; G. The context makes it quite clear that an unsheltered spot is intended, but as the Norwegian pine flourishes on the hill and dies out among houses, we may perhaps infer that the poem did not originate in Norway."
+      ],
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Hrörnar þöll   sús stendr þorpi á,",
+        "hlýrat börkr né barr;",
+        "svá es maþr   sás manngi ann,",
+        "hvat skal hann lengi lifa?"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1292,14 +1668,23 @@
         "and all friendship soon is spoiled."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "75",
+      "footnotes": [
+        "51.—Five days, the old week before the Christian week of seven days."
+      ],
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Eldi heitari   brinnr meþ illum vinum",
+        "friþr fimm daga,",
+        "en þá sloknar,   es enn sétti kömr,",
+        "ok versnar vinskapr allr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1317,7 +1702,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "75",
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1326,7 +1711,14 @@
         "drink",
         "reputation",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Mikit eitt   skala manni gefa,",
+        "opt kaupir í litlu lof;",
+        "meþ hölfum hleifi   ok meþ höllu keri",
+        "fengumk félaga."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1343,14 +1735,24 @@
         "'tis shared by the fools and the sage."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "75",
+      "footnotes": [
+        "53.—Hvár, B’s emendation, Dt. Hl. L.; Hvar, R, H. G. J. S.",
+        "53.—Many useless suggestions have been made to explain this strophe, which is perhaps only a general reflection on the vanity of human nature."
+      ],
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Lítilla sanda   lítilla sǽva:",
+        "lítil eru geþ guma;",
+        "þvít allir menn   urþut jafnspakir,",
+        "hölf es öld hvár."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1367,14 +1769,23 @@
         "who knows much of many things."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "75",
+      "footnotes": [
+        "54.—Era, Dt. Hl.; er, R, G. H."
+      ],
+      "source_page": "Old Norse 74; English 75",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=163",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Meþalsnotr   skyli manna hverr,",
+        "ǽva til snotr sé;",
+        "þeim era fyrþa   fegstr at lifa,",
+        "es vel mart vitu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=162"
     },
     {
       "edition_slug": "bray-1908",
@@ -1392,13 +1803,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Meþalsnotr   skyli manna hverr,",
+        "ǽva til snotr sé;",
+        "þvít snotrs manns hjarta   verþr sjaldan glatt,",
+        "ef sá’s alsnotr es á."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1416,13 +1834,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Meþalsnotr   skyli manna hverr,",
+        "ǽva til snotr sé;",
+        "örlög sín   viti engi fyrir,",
+        "þeim’s sorgalausastr sefi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1439,14 +1864,23 @@
         "but grows over secret through silence."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "77",
+      "footnotes": [
+        "57, line 3.—R, Dt. Hl. J., maþr manni verþr af máli kuþr, Mh. G. H. S."
+      ],
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Brandr af brandi   brenn unz brunninn es,",
+        "funi kveykisk af funa;",
+        "maþr af manni   verþr at máli kuþr,",
+        "en til dœlskr af dul."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1464,11 +1898,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ár skal rísa   sás annars vill",
+        "fé eþa fjör hafa;",
+        "liggjandi ulfr   sjaldan lǽr of getr",
+        "né sofandi maþr sigr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1486,13 +1927,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ár skal rísa   sás á yrkjendr fá",
+        "ok ganga síns verka á vit;",
+        "mart of dvelr   þanns of morgin sefr,",
+        "halfr es auþr und hvötum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1510,11 +1958,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þurra skíþa   ok þakinna nǽfra,",
+        "þess kann maþr mjöt,",
+        "þess viþar   es vinnask megi",
+        "mál ok misseri."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1532,14 +1987,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "77",
+      "source_page": "Old Norse 76; English 77",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=165",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þveginn ok mettr   ríþi maþr þingi at,",
+        "þót sét vǽdr til vel;",
+        "skúa ok bróka   skammisk engi maþr,",
+        "né hests in heldr,",
+        "þót hann hafit goþan."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=164"
     },
     {
       "edition_slug": "bray-1908",
@@ -1556,14 +2019,23 @@
         "there are few to defend his cause."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "79",
+      "footnotes": [
+        "62.—The meaning of this strophe is somewhat obscure, but perhaps the idea is that the eagle, wont to seek his food in the quiet mountain pools, is baffled in face of the stormy sea; see Vsp. 59."
+      ],
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Snapir ok gnapir,   es til sǽvar kömr,",
+        "örn á aldinn mar;",
+        "svá es maþr   es meþr mörgum kömr",
+        "ok á formǽlendr fá."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1581,14 +2053,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "79",
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "watchfulness",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fregna ok segja   skal fróþra hverr,",
+        "sás vill heitinn horskr;",
+        "einn vita,   né annarr skal,",
+        "þjóþ veit, ef þrír ’ú."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1606,11 +2085,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "79",
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ríki sitt   skyli ráþsnotra hverr",
+        "í hófi hafa;",
+        "þá þat fiþr,   es meþ frœknum kömr,",
+        "at engi’s einna hvatastr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1627,15 +2113,24 @@
         "he may win reward of ill."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "79",
+      "footnotes": [
+        "65, lines 1 and 2.—A blank in R is thus supplied by the paper MSS., B. C. T. S."
+      ],
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "[Gǽtinn ok geyminn   skyli gumna hverr",
+        "ok varr at vintrausti]",
+        "orþa þeira,   es maþr öþrum segir,",
+        "opt hann gjöld of getr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1652,14 +2147,23 @@
         "never hits he the joint who is hated."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "79",
+      "footnotes": [
+        "66.—Hits the joint; or, as we should say, hits the nail on the head."
+      ],
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Mikilsti snimma   kvamk í marga staþi,",
+        "en til síþ í suma;",
+        "öl vas drukkit,   sumt vas ólagat:",
+        "sjaldan hittir leiþr í liþ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1677,14 +2181,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "79",
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Hér ok hvar   mundi mér heim of boþit,",
+        "ef þyrftak at málungi mat",
+        "eþa tvau lǽr hengi   at ens tryggva vinar,",
+        "þars hafþak eitt etit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1702,13 +2213,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "79",
+      "source_page": "Old Norse 78; English 79",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=167",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Eldr es baztr   meþ ýta sunum",
+        "auk sólar sýn,",
+        "heilyndi sitt   ef maþr hafa naïr,",
+        "án viþ löst at lifa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=166"
     },
     {
       "edition_slug": "bray-1908",
@@ -1726,7 +2244,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "81",
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1735,7 +2253,14 @@
         "kinship",
         "wealth",
         "reputation"
-      ]
+      ],
+      "old_norse_lines": [
+        "Esat maþr alls vesall,   þót sé illa heill;",
+        "sumr’s af sunum sǽll,",
+        "sumr af frǽndum,   sumr af fé œrnu,",
+        "sumr af verkum vel."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1752,15 +2277,24 @@
         "and himself lying dead at the door."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "81",
+      "footnotes": [
+        "70.—An sé ólifþum, R’s emendation, B. Gv. Mh G. G. H. S. J.; ok sǽllifþum, R, Dt. Hl. Mb. L."
+      ],
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "life-and-death",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Betra’s lifþum   an sé ólifþum,",
+        "ey getr kvikr kú;",
+        "eld sák upp brinna   auþgum manni fyrir,",
+        "en úti vas dauþr fyr durum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1778,13 +2312,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "81",
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Haltr ríþr hrossi,   hjörþ rekr handarvanr,",
+        "daufr vegr ok dugir;",
+        "blindr es betri   an brendr sé,",
+        "nýtr mangi nás."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1801,8 +2342,10 @@
         "save by kinsmen to kinsmen."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "81",
+      "footnotes": [
+        "72.—Stones, Icelandic bautarsteinar were monumental stones set upon the high road, many thousands of which are preserved, some with runic inscriptions."
+      ],
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1810,7 +2353,14 @@
         "kinship",
         "reputation",
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Sunr es betri,   þót sé síþ of alinn",
+        "ept genginn guma;",
+        "sjaldan bautarsteinar   standa brautu nǽr,",
+        "nema reisi niþr at niþ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1834,8 +2384,11 @@
         "and blows round yet more in a month."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "81",
+      "footnotes": [
+        "73.—Einherjar, Mh. G. H. S.; eins herjar, R, Dt. Hl.",
+        "73.—This agrees with the Icelandic proverb: A man’s hand may oft be found beneath a wolf-skin; but others understand: There is chance of a fist from under a cloak."
+      ],
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1843,7 +2396,17 @@
         "speech",
         "watchfulness",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Tveir’u einherjar,   tunga’s höfuþs bani;",
+        "erumk í heþin hverjan   handar vǽni.",
+        "Nótt verþr feginn   sás nesti truir,",
+        "skammar’u skips rár",
+        "hverf es haustgríma;",
+        "fjölþ of viþrir   á fimm dögum,",
+        "en meira á mánaþi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1860,15 +2423,24 @@
         "and for that should bear no blame."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "81",
+      "footnotes": [
+        "74.—Af öþrum, R. K. D. Mk. B. M.; aflöþrum R; af löþrum Hl.; af auþi um, H. G. S.; af aurum, Gv. V. J."
+      ],
+      "source_page": "Old Norse 80; English 81",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=169",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Veita maþr   hinns vǽtki veit:",
+        "margr verþr af öþrum api;",
+        "maþr es auþugr,   annarr óauþugr,",
+        "skyli þann vǽtkis vá."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=168"
     },
     {
       "edition_slug": "bray-1908",
@@ -1886,7 +2458,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1894,7 +2466,14 @@
         "life-and-death",
         "reputation",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Deyr fé,   deyja frǽndr,",
+        "deyr sjalfr et sama,",
+        "en orþstírr   deyr aldrigi",
+        "hveims sér góþan getr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -1912,7 +2491,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1920,7 +2499,14 @@
         "life-and-death",
         "reputation",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Deyr fé,   deyja frǽndr,",
+        "deyr sjalfr et sama;",
+        "ek veit einn   at aldri deyr:",
+        "dómr of dauþan hvern."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -1938,13 +2524,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fullar grindr   sák fyr Fitjungs sunum,",
+        "nú bera vánarvöl;",
+        "svá es auþr   sem augabragþ,",
+        "hann es valtastr vina."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -1962,14 +2555,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ósnotr maþr,   ef eignask getr",
+        "fé eþa fljóþs munugþ,",
+        "metnaþr þroask,   en manvit aldri,",
+        "fram gengr hann drjúgt í dul."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -1986,8 +2586,10 @@
         "then silence is surely best."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "83",
+      "footnotes": [
+        "79.—Runes, st. 139, 141."
+      ],
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -1995,7 +2597,15 @@
         "runes",
         "speech",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat’s þá reynt,   es at rúnum spyrr,",
+        "enum reginkunnum:",
+        "þeims görþu ginnregin,",
+        "ok fáþi fimbulþulr,",
+        "þá hefr bazt ef þegir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -2012,7 +2622,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2021,7 +2631,13 @@
         "reputation",
         "life-and-death",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "At kveldi skal dag leyfa,   konu es brend es,",
+        "mǽki es reyndr es,   mey es gefn es,",
+        "ís es yfir kömr,   öl es drukkit es."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -2039,13 +2655,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "83",
+      "source_page": "Old Norse 82; English 83",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=171",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Í vindi skal viþ höggva,   veþri á sjó roa,",
+        "myrkri viþ man spjalla,   mörg ’ru dags augu;",
+        "á skip skal skriþar orka,   en á skjöld til hlífar,",
+        "mǽki höggs,   en mey til kossa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=170"
     },
     {
       "edition_slug": "bray-1908",
@@ -2062,13 +2685,19 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Viþ eld skal öl drekka,   en á ísi skríþa,",
+        "magran mar kaupa,   en mǽki saurgan,",
+        "heima hest feita,   en hund á búi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2086,14 +2715,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Meyjar orþum   skyli manngi trua,",
+        "né þvís kveþr kona;",
+        "þvít at hverfanda hvéli   vöru þeim hjörtu sköpuþ",
+        "ok brigþ í brjóst of lagiþ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2111,11 +2747,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Brestanda boga,   brinnanda loga,",
+        "gínanda ulfi,   galandi kráku,",
+        "rýtanda svíni,   rótlausum viþi,",
+        "vaxanda vági,   vellanda katli,"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2133,14 +2776,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "fljúganda fleini,   fallandi báru,",
+        "ísi einnǽttum,   ormi hringlegnum,",
+        "brúþar beþmálum   eþa brotnu sverþi,",
+        "bjarnar leiki   eþa barni konungs,"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2162,9 +2812,9 @@
         "useless were it   with one leg broken—",
         "be never so trustful   as these to trust."
       ],
-      "prose_note": null,
+      "prose_note": "Bray’s printed manuscript reference numbers: (85), (86).",
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2174,7 +2824,16 @@
         "hospitality",
         "friendship",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "sjúkum kalfii,   sjálfráþa þrǽli,",
+        "völu vilmǽli,   val nýfelldum—",
+        "bróþurbana sínum,   þót á brautu mǽti,",
+        "húsi hálfbrunnu,   hesti alskjótum—",
+        "þá’s jór ónýtr,   ef einn fótr brotnar;—",
+        "verþit maþr svá tryggr,   at þessu truï öllu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2192,7 +2851,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2200,7 +2859,14 @@
         "friendship",
         "wisdom",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Akri ársánum   trui engi maþr",
+        "né til snimma syni:",
+        "veþr rǽþr akri,   en vit syni,",
+        "hǽtt es þeira hvárt."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2219,13 +2885,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "85",
+      "source_page": "Old Norse 84; English 85",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=173",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Svá’s friþr kvenna   es flátt hyggja,",
+        "sem aki jó óbryddum   á ísi hálum,",
+        "teitum, tvévetrum,   ok sé tamr illa,",
+        "eþa í byr óþum   beiti stjórnlausu,",
+        "eþa skyli haltr henda   hrein í þáfjalli."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=172"
     },
     {
       "edition_slug": "bray-1908",
@@ -2242,15 +2916,24 @@
         "and wile the wisest of hearts."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "87",
+      "footnotes": [
+        "89.—Odin has had many love adventures in disguise ; see Hrbl. st. 16, 18, 30."
+      ],
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Bert ek nú mǽli   þvít ek bǽþi veit,",
+        "brigþr es karla hugr konum;",
+        "þá vér fegrst mǽlum,   es vér flást hyggjum,",
+        "þat tǽlir horska hugi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2268,7 +2951,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "87",
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2276,7 +2959,14 @@
         "speech",
         "reputation",
         "wealth"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fagrt skal mǽla   ok fé bjóþa",
+        "sás vill fljóþs ást fá,",
+        "líki leyfa   ens ljósa mans:",
+        "sá fǽr es friar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2294,13 +2984,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "87",
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ástar firna   skyli engi maþr",
+        "annan aldrigi;",
+        "opt fá á horskan,   es á heimskan né fá,",
+        "lostfagrir litir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2318,13 +3015,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "87",
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Eyvitar firna   es maþr annan skal",
+        "þess’s of margan gengr guma;",
+        "heimska ór horskum   görir hölþa sunu",
+        "sá enn mátki munr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2342,14 +3046,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "87",
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Hugr einn þat veit,   es býr hjarta nǽr,",
+        "einn’s hann sér of sefa;",
+        "öng es sótt verri   hveim snotrum manni",
+        "an sér öngu at una."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2367,13 +3078,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "87",
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat ek þá reynda,   es ek í reyri sat",
+        "ok vǽttak míns munar;",
+        "hold ok hjarta   vörumk en horska mǽr,",
+        "þeygi at heldr hana hefik."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2390,14 +3108,23 @@
         "save I lived with that lovely form."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "87",
+      "footnotes": [
+        "95.—Billing, a dwarf."
+      ],
+      "source_page": "Old Norse 86; English 87",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=175",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Billings mey   ek fann beþjum á",
+        "sólhvita sofa;",
+        "jarls ynþi   þóttumk etki vesa,",
+        "nema viþ þat lík at lifa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=174"
     },
     {
       "edition_slug": "bray-1908",
@@ -2415,11 +3142,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "‘Auk nǽr aptni   skaltu, Óþinn! koma,",
+        "ef þú vill þér mǽla man;",
+        "allt eru ósköp,   nema einir viti",
+        "slíkan löst saman.’"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2437,13 +3171,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Aptr ek hvarf   ok unna þóttumk,",
+        "vísum vilja frá;",
+        "hitt ek hugþa,   at ek hafa mynda",
+        "geþ hennar allt ok gaman."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2461,11 +3202,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Svá kvam ek nǽst,   at en nýta vas",
+        "vígdrótt öll of vakin;",
+        "meþ brinnöndum ljósum   ok bornum viþi—",
+        "svá var mér vílstígr vitaþr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2483,11 +3231,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Auk nǽr morni,   es ek vas enn of kominn,",
+        "þá vas saldrótt of sofin;",
+        "grey eitt fannk þá   ennar góþu konu",
+        "bundit beþjum á."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2507,13 +3262,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Mörg es góþ mǽr,   ef görva kannar,",
+        "hugbrigþ viþ hali:",
+        "þá ek þat reynda,   es et ráþspaka",
+        "teygþak á flǽrþir fljóþ;",
+        "háþungar hverrar   leitaþi mer et horska man,",
+        "ok hafþak þess vǽtki vífs."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2531,9 +3295,9 @@
         "he is ‘Simpleton’ named   who has nought to say,",
         "for such is the fashion of fools."
       ],
-      "prose_note": null,
+      "prose_note": "Bray’s printed manuscript reference numbers: (100), (101).",
       "footnotes": [],
-      "source_page": "89",
+      "source_page": "Old Norse 88; English 89",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=177",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2542,7 +3306,16 @@
         "watchfulness",
         "speech",
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Heima glaþr gumi   ok viþ gesti reifr",
+        "sviþr skal of sik vesa;",
+        "minnugr ok málugr,   ef hann vill margfróþr vesa,",
+        "opt skal góþs geta;",
+        "fimbulfambi heitir   sás fátt kann segja,",
+        "þat’s ósnotrs apal."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=176"
     },
     {
       "edition_slug": "bray-1908",
@@ -2559,15 +3332,24 @@
         "my desire in Suttung's halls."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "91",
+      "footnotes": [
+        "102.—Suttung, a giant of the underworld. For Snorri’s version of this story, see Introd. and cf. Grm. st. 52."
+      ],
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Enn aldna jötun sóttak,   nu emk aptr of kominn,",
+        "fátt gatk þegjandi þar;",
+        "mörgum orþum   mǽltak í minn frama",
+        "í Suttungs sölum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2584,12 +3366,21 @@
         "I dared my life for a draught."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "91",
+      "footnotes": [
+        "103.—Rati or the Gnawer, a tool."
+      ],
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Rata munn   létumk rúms of fá",
+        "auk of grjót gnaga,",
+        "yfir ok undir   stóþumk jötna vegir,",
+        "svá hǽttak höfþi til."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2607,13 +3398,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "91",
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Gunnlöþ göfumk   gollnum stóli á",
+        "drykk ens dýra mjaþar;",
+        "ill iþgjöld   létk hana eptir hafa",
+        "síns ens heila hugar,",
+        "síns ens svára sefa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2630,14 +3429,23 @@
         "is brought to men's earthly abode."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "91",
+      "footnotes": [
+        "105.—The Soul-stirrer, st. 139. One of Odin’s characters is that of Song-giver to man; see st. 141, 159, Introd. and Hdl. st. 3."
+      ],
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Vel keypts litar   hefk vel notit,",
+        "fás es fróþum vant;",
+        "þvít Óþrörir   es nú upp kominn",
+        "á alda vés jaþar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2655,11 +3463,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "91",
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ifi ’rumk á,   at vǽrak enn kominn",
+        "jötna görþum ór,",
+        "ef Gunnlaþar né nytak,   ennar góþu konu,",
+        "þeirars lögþumk arm yfir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2676,15 +3491,26 @@
         "or had Suttung slain him below?"
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "91",
+      "footnotes": [
+        "107, line 2.—Mh. Gv. Mk. G. S. J. agree that this line is an interpolation, as it spoils both sense and metre.",
+        "107.—Baleworker, the name which Odin had given himself in disguise."
+      ],
+      "source_page": "Old Norse 90; English 91",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=179",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ens hindra dags   gengu hrímþursar",
+        "[Háva ráþs at fregna]",
+        "Háva höllu í;",
+        "at Bölverki spurþu,   ef vǽri meþ böndum kominn",
+        "eþa hefþi Suttungr of soit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=178"
     },
     {
       "edition_slug": "bray-1908",
@@ -2701,15 +3527,24 @@
         "and Gunnlod caused to weep."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "93",
+      "footnotes": [
+        "108.—Stray-Singer, the meaning of Loddfafnir is not yet fully decided; see Introd."
+      ],
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Baugeiþ Óþinn   hykk at unnit hafi,",
+        "hvat skal hans trygþum trua?",
+        "Suttung svikvinn   hann lét sumbli frá",
+        "ok grǽtta Gunnlöþu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2726,8 +3561,11 @@
         "I listened to the speech of men."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "93",
+      "footnotes": [
+        "109.—Manna mál, R Dt. Hl. J.; háva mál, Mh. S. G. H. Mk.",
+        "109.—Well of Weird, the most sacred spot in the world, where the gods meet in council under Yggdrasil; see Grm. st. 30, Vsp. st. 19."
+      ],
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2735,7 +3573,14 @@
         "hospitality",
         "speech",
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "Mál’s at þylja   þular stóli á:",
+        "Urþar brunni at",
+        "sák ok þagþak,   sák ok hugþak,",
+        "hlýddak á manna mál."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2753,7 +3598,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "93",
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2761,7 +3606,14 @@
         "hospitality",
         "speech",
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "of rúnar heyrþak dœma,   né of ráþum þögþu",
+        "Háva höllu at,",
+        "Háva höllu í;",
+        "heyrþak segja svá."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2780,11 +3632,19 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "93",
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "nótt þú rísat   nema á njósn sér",
+        "eþa leitir þér innan út staþar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2803,13 +3663,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "93",
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "watchfulness"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "fjölkunnigri konu   skalta í faþmi sofa,",
+        "svát hón lyki þik liþum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2827,11 +3695,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "93",
+      "source_page": "Old Norse 92; English 93",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=181",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Hón svá görir,   at þú gaïr eigi",
+        "þings né þjóþans máls;",
+        "mat þú villat   né mannskis gaman,",
+        "ferr þú sorgafullr at sofa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=180"
     },
     {
       "edition_slug": "bray-1908",
@@ -2850,11 +3725,19 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "annars konu   teyg þér aldrigi",
+        "eyrarúnu at."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -2873,14 +3756,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "á fjalli eþa firþi   ef þik fara tíþir,",
+        "fásktu at virþi vel."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -2901,11 +3792,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "illan mann   láttu aldrigi",
+        "óhöpp at þér vita,",
+        "þvít af illum manni   fǽr þú aldrigi",
+        "gjöld ens góþa hugar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -2923,14 +3824,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "life-and-death"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ofarla bíta   ek sá einum hal",
+        "orþ illrar konu;",
+        "fláráþ tunga   varþ hánum at fjörlagi,",
+        "ok þeygi of sanna sök."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -2951,14 +3859,24 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "veiztu ef vin átt   þanns þú vel truir,",
+        "farþu at finna opt,",
+        "þvít hrísi vex   ok hávu grasi",
+        "vegr es vǽtki tröþr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -2977,7 +3895,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "95",
+      "source_page": "Old Norse 94; English 95",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=183",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -2985,7 +3903,15 @@
         "watchfulness",
         "friendship",
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "góþan mann   teyg þér at gamanrúnum",
+        "ok nem líknargaldr meþan lifir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=182"
     },
     {
       "edition_slug": "bray-1908",
@@ -3006,14 +3932,24 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "vin þínum   ves þú aldrigi",
+        "fyrri at flaumslitum;",
+        "sorg etr hjarta,   ef þú segja né naïr",
+        "einhverjum allan hug."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3032,13 +3968,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "orþum skipta   þú skalt aldrigi",
+        "viþ ósvinna apa;"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3056,14 +4000,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech",
         "reputation"
-      ]
+      ],
+      "old_norse_lines": [
+        "þvít af illum manni   mundu aldrigi",
+        "góþs laun of geta,",
+        "en góþr maþr   mun þik görva mega",
+        "líknfastan at lofi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3081,14 +4032,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship",
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Sifjum’s þá blandat,   hverrs segja rǽþr",
+        "einum allan hug:",
+        "allt es betra   an sé brigþum at vesa,",
+        "esat vinr es vilt eitt segir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3107,13 +4065,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "þrimr orþum senna   skalta þér viþ verra mann;",
+        "opt enn betri bilar,",
+        "þas enn verri vegr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3134,11 +4101,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "97",
+      "source_page": "Old Norse 96; English 97",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=185",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "skósmiþr þú vesir   né skeptismiþr,",
+        "nema þér sjölfum sér;",
+        "skór’s skapaþr illa   eþa skapt sé rangt,",
+        "þá’s þér böls beþit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=184"
     },
     {
       "edition_slug": "bray-1908",
@@ -3157,14 +4134,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "watchfulness",
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "hvars böl kannt,   kveþu þer bölvi at",
+        "ok gefat fiöndum friþ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3183,11 +4168,19 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "illu feginn   ves þú aldrigi,",
+        "en lát þer at góþu getit."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3206,14 +4199,23 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "upp líta   skalattu í orrostu—",
+        "gjalti glíkir   verþa gumna synir—",
+        "síþr þitt of heilli halir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3234,11 +4236,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "ef vill þér góþa konu   kveþja at gamanrúnum",
+        "ok fá fögnuþ af,",
+        "fögru skalt heita   ok láta fast vesa;",
+        "leiþisk manngi gótt, ef getr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3259,14 +4271,23 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "watchfulness",
         "drink"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "varan biþk þik vesa   ok eigi ofvaran;",
+        "ves viþ öl varastr   ok viþ annars konu",
+        "ok viþ þat et þriþja,   at þik þjófar né leiki."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3285,14 +4306,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "99",
+      "source_page": "Old Norse 98; English 99",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=187",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "at háþi né hlátri   hafþu aldrigi",
+        "gest né ganganda;"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=186"
     },
     {
       "edition_slug": "bray-1908",
@@ -3310,13 +4339,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "101",
+      "source_page": "Old Norse 100; English 101",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=189",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "opt vitu ógörla   þeirs sitja inni fyrir,",
+        "hvers þeir’u kyns es koma.",
+        "Esat maþr svá góþr,   at galli né fylgi,",
+        "né svá illr, at einugi dugi."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=188"
     },
     {
       "edition_slug": "bray-1908",
@@ -3338,14 +4374,28 @@
         "and swing with the skins."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "101",
+      "footnotes": [
+        "133.—Rennets, in Iceland the maw rennets of a calf were, and are still hung up to dry, and used for curdling milk."
+      ],
+      "source_page": "Old Norse 100; English 101",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=189",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "speech"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "at hárum þul   hlǽpu aldrigi,",
+        "opt’s gott þats gamlir kveþa;",
+        "opt ór skörpum belg   skilin orþ koma",
+        "þeims hangir meþ hám",
+        "ok skollir meþ skrám",
+        "ok váfir meþ vilmögum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=188"
     },
     {
       "edition_slug": "bray-1908",
@@ -3364,13 +4414,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "101",
+      "source_page": "Old Norse 100; English 101",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=189",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "gest né geyja   ne á grind hrökkvir,",
+        "get þú váluþum vel."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=188"
     },
     {
       "edition_slug": "bray-1908",
@@ -3388,13 +4446,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "101",
+      "source_page": "Old Norse 100; English 101",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=189",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ramt’s þat tré   es ríþa skal",
+        "öllum at upphloki:",
+        "baug þú gef,   eþa þat biþja mun",
+        "þér lǽs hvers á liþu."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=188"
     },
     {
       "edition_slug": "bray-1908",
@@ -3416,15 +4481,30 @@
         "herb o'er cattle plagues,   runes o'er harm.]"
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "101",
+      "footnotes": [
+        "136—Viþ haulvi hýrogi, V’s emendation, S. ; haull viþ hýrogi, R ; höll viþ hýrógi, J. G. H. Gv.",
+        "136.—Deals with magic, and belongs to the spell songs rather than here."
+      ],
+      "source_page": "Old Norse 100; English 101",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=189",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink",
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ráþumk þér, Loddfáfnir!   en þú ráþ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "hvars öl drekkr,   kjóstu þér jarþarmegin—",
+        "[þvít jörþ tekr viþ ölþri,   en aldr viþ sóttum,",
+        "eik viþ abbindi,   ax viþ fjölkyngi,",
+        "viþ haulvi hýrogi,   heiptum skal mána kveþja,",
+        "beiti viþ bitsóttum,   en viþ bölvi rúnar—]",
+        "fold skal viþ flóþi taka."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=188"
     },
     {
       "edition_slug": "bray-1908",
@@ -3443,12 +4523,23 @@
         "from what roots it rises to heaven."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "103",
+      "footnotes": [
+        "137.—Vindga, R, H. G. S. Dt. Hl.; vinga meiþi, J.; vinga-meiþi, C 137.—A windy Tree, this must be Yggdrasil. The same words are used with regard to it under the name of Mimir’s tree; see Fj. st. 14."
+      ],
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Veitk at hekk   vindga meiþi á",
+        "nǽtr allar niu,",
+        "geiri undaþr   ok gefinn Óþni,",
+        "sjalfr sjölfum mér,",
+        "á þeim meiþi,   es manngi veit,",
+        "hvers hann af rótum rinn."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3465,14 +4556,23 @@
         "then back I fell from thence."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "103",
+      "footnotes": [
+        "138.—Sǽldu, E. Magnússon, G.; seldu, R. For comments on these strophes, see B. Stud., E. Magnússon, “Odin’s Horse,” and Chadwick “Cult of Odin.” 138.—Back I fell, the attainment of the runes had released him from the tree."
+      ],
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "Viþ hleifi mik sǽldu   né viþ hornigi;",
+        "nýsta ek niþr:",
+        "namk upp rúnar,   œpandi namk;",
+        "fell ek aptr þaþan."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3489,15 +4589,24 @@
         "with the Soulstirrer's drops I was showered."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "103",
+      "footnotes": [
+        "139.—Mimir, who was a Jötun and Odin’s teacher, is presumably the son of the giant Bale-thorn, the grandfather of Odin (Rydberg), although his name is not given here."
+      ],
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "drink",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Fimbulljóþ niu   namk af enum frǽgja syni",
+        "Bölþorns Bestlu föþur;",
+        "ok drykk of gatk,   ens dýra mjaþar",
+        "ausenn Óþröri."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3515,7 +4624,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "103",
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -3523,7 +4632,15 @@
         "speech",
         "wisdom",
         "reputation"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þá namk frǽvask   ok fróþr vesa",
+        "ok vaxa ok vel hafask:",
+        "orþ mér af orþi   orþs leitaþi,",
+        "verk mér af verki verks.",
+        "*   *   *   *   *"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3541,13 +4658,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "103",
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "Rúnar munt finna   ok ráþna stafi,",
+        "mjök stóra stafi,",
+        "mjök stinna stafi,",
+        "es fáþi fimbulþulr   ok görþu ginnregin,",
+        "es reist Hróptr ragna:"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3564,12 +4689,22 @@
         "graved some for the sons of men."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "103",
+      "footnotes": [
+        "142. —Alsviþr, paper MSS., G. S. R.; ásviþr, R; en fyr ýta sunum, Mk. S. H. G., missing R.",
+        "142.—All-wise, this giant is unknown, unless identical with Much-wise; see Fj."
+      ],
+      "source_page": "Old Norse 102; English 103",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=191",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Óþinn meþ ásum,   en fyr ölfum Daïnn,",
+        "Dvalinn dvergum fyrir,",
+        "Alsviþr jötnum fyr   en fyr ýta sunum",
+        "reistk sjálfr sumar."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=190"
     },
     {
       "edition_slug": "bray-1908",
@@ -3587,11 +4722,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "105",
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Veiztu hvé rísta skal,   veiztu hvé ráþa skal?",
+        "veiztu hvé fá skal,   veiztu hvé freista skal?",
+        "veiztu hvé biþja skal,   veiztu hvé blóta skal?",
+        "veiztu hvé senda skal,   veiztu hvé soa skal?"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3610,14 +4752,26 @@
         "Then he rose from the deep,   and came again."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "105",
+      "footnotes": [
+        "144.—Odin, here called by his name Thund, the meaning of which is unknown; see Grm. st. 3."
+      ],
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "generosity"
-      ]
+      ],
+      "old_norse_lines": [
+        "Betra’s óbeþit   an sé ofblótit,",
+        "ey sér til gildis gjöf;",
+        "betra’s ósent   an sé ofsoït.",
+        ".   .   .   .   .   .   .   .   .",
+        "Svá Þundr of reist   fyr þjóþa rök,",
+        "þar hann upp of reis,   es hann aptr of kvam.",
+        "*   *   *   *   *"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3635,14 +4789,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "105",
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "life-and-death",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þau ljóþ kannk   es kannat þjóþans kona",
+        "né mannskis mögr:",
+        "hjölp heitir eitt,   en þat þér hjalpa mun",
+        "viþ sökum ok sorgum ok sútum görvöllum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3658,11 +4819,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "105",
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk annat   es þurfu ýta synir",
+        "þeirs vilja lǽknar lifa.",
+        ".   .   .   .   .   .   .   .   .   .   .   .   .   .",
+        ".   .   .   .   .   .   ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3680,13 +4848,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "105",
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "watchfulness"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et þriþja,   ef mér verþr þörf mikil",
+        "hapts viþ heiptmögu:",
+        "eggjar deyfik   minna andskota,",
+        "bítat þeim vápn né velir."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3704,11 +4879,19 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "105",
+      "source_page": "Old Norse 104; English 105",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=193",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk et fjórþa,   ef mér fyrþar bera",
+        "bönd at boglimum:",
+        "svá ek gel,   at ek ganga má,",
+        "sprettr af fötum fjöturr,",
+        "en af höndum hapt."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=192"
     },
     {
       "edition_slug": "bray-1908",
@@ -3726,11 +4909,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk et fimta,   ef sék af fári skotinn",
+        "flein í folki vaþa:",
+        "flýgra svá stint,   at ek stöþvigak,",
+        "ef ek hann sjónum of sék."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3748,11 +4938,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk et sétta,   ef mik sǽrir þegn",
+        "á rótum rás viþar:",
+        "ok þann hal,   es mik heipta kveþr,",
+        "eta mein heldr an mik."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3770,13 +4967,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et sjaunda,   ef sék hávan loga",
+        "sal of sessmögum:",
+        "brinnrat svá breitt,   at ek bjargigak;",
+        "þann kannk galdr at gala."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3794,14 +4998,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et átta,   es öllum es",
+        "nytsamligt at nema:",
+        "hvars hatr vex   meþ hildings sunum,",
+        "þat mák bǽta brátt."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3819,14 +5030,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality",
         "travel"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et niunda,   ef mik nauþr of stendr",
+        "at bjarga fari minu á floti:",
+        "vind ek kyrri   vági á,",
+        "ok svǽfik allan sǽ."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3843,14 +5061,24 @@
         "out of skins and wits bewildered."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "107",
+      "footnotes": [
+        "154.—The witches, or “hedge-riders,” who could change their shapes or skins (Icel. hama), were thus deprived of their magic powers."
+      ],
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et tiunda,   ef ek sé túnriþur",
+        "leika lopti á:",
+        "ek svá vinnk,   at þǽr villar fara",
+        "sinna heim hama,",
+        "sinna heim haga."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3870,13 +5098,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "107",
+      "source_page": "Old Norse 106; English 107",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=195",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "friendship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et ellifta,   ef skalk til orrostu",
+        "leiþa langvini:",
+        "und randir gelk,   en þeir meþ ríki fara",
+        "heilir hildar til,",
+        "heilir hildi frá,",
+        "koma þeir heilir hvaþan."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=194"
     },
     {
       "edition_slug": "bray-1908",
@@ -3893,14 +5130,24 @@
         "that the being descends and speaks."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "109",
+      "footnotes": [
+        "156.—Cf. Bdr. st. 3."
+      ],
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "runes"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et tolfta,   ef sék á tré uppi",
+        "váfa virgilná:",
+        "svá ek ríst   ok í rúnum fák,",
+        "at sá gengr gumi",
+        "ok mǽlir viþ mik."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -3917,14 +5164,23 @@
         "never slain shall he bow before sword."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "109",
+      "footnotes": [
+        "157.—Sprinkle with water, an old heathen rite of purification; see Rþ. st. 6."
+      ],
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "hospitality"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et þrettánda,   ef skalka þegn ungan",
+        "verpa vatni á:",
+        "munat hann falla,   þótt í folk komi,",
+        "hnigra sá halr fyr hjörum."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -3942,11 +5198,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "109",
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk et fjogrtánda,   ef skalk fyrþa liþi",
+        "telja tíva fyrir:",
+        "ása ok alfa   ek kann allra skil,",
+        "fáir kann ósnotr svá."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -3963,14 +5226,23 @@
         "and wisdom to Odin who utters."
       ],
       "prose_note": null,
-      "footnotes": [],
-      "source_page": "109",
+      "footnotes": [
+        "159.—Folk-stirrer, this dwarf is not mentioned elsewhere."
+      ],
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et fimtánda,   es gól þjóþrœrir",
+        "dvergr fyr Dellings durum:",
+        "afl gól hann ásum,   en ölfum frama,",
+        "hyggju Hróptatý."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -3988,13 +5260,20 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "109",
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et sextánda,   ef vilk ens svinna manns",
+        "hafa geþ allt ok gaman:",
+        "hugi ek hverfi   hvítarmri konu",
+        "ok snýk hennar öllum sefa."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -4010,11 +5289,18 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "109",
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
-      "themes": []
+      "themes": [],
+      "old_norse_lines": [
+        "Þat kannk et sjautjánda, ef .   .   .   .   .   .",
+        ".   .   .   .   .   .   .   .",
+        "svá ek.   .   .   .   .   . at mik seint mun firrask",
+        "et manunga man."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -4032,13 +5318,21 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "109",
+      "source_page": "Old Norse 108; English 109",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=197",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "wisdom"
-      ]
+      ],
+      "old_norse_lines": [
+        "Ljóþa þessa   mundu, Loddfáfnir!",
+        "lengi vanr vesa,",
+        "þót þér góþ sé,   ef þú getr,",
+        "nýt, ef þú nemr,",
+        "þörf, ef þú þiggr."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=196"
     },
     {
       "edition_slug": "bray-1908",
@@ -4058,13 +5352,22 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "111",
+      "source_page": "Old Norse 110; English 111",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=199",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
       "themes": [
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Þat kannk et áttjánda,   es ek ǽva kennik",
+        "mey né manns konu—",
+        "allt es betra   es einn of kann,",
+        "þat fylgir ljóþa lokum—",
+        "nema þeiri einni,   es mik armi verr",
+        "eþa mín systir sé."
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=198"
     },
     {
       "edition_slug": "bray-1908",
@@ -4082,7 +5385,7 @@
       ],
       "prose_note": null,
       "footnotes": [],
-      "source_page": "111",
+      "source_page": "Old Norse 110; English 111",
       "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=199",
       "license_reference": "https://creativecommons.org/public-domain/mark/1.0/",
       "review_status": "published",
@@ -4090,7 +5393,46 @@
         "hospitality",
         "speech",
         "kinship"
-      ]
+      ],
+      "old_norse_lines": [
+        "Nú ’ru Háva mál   kveþin höllu í,",
+        "allþörf ýta sunum,",
+        "óþörf jötna sunum;",
+        "heill sá’s kvaþ!   heill sá’s kann!",
+        "njóti sá’s nam!",
+        "heilir þeirs hlýddu!"
+      ],
+      "old_norse_source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=198"
     }
-  ]
+  ],
+  "editorial_commentary": {
+    "title": "The Words of Odin, the High One",
+    "source_page": "xxv–xxxii",
+    "source_reference": "https://archive.org/download/elderorpoeticedd01brayuoft/elderorpoeticedd01brayuoft.pdf#page=35",
+    "paragraphs": [
+      "Another poem introducing some of the more remarkable and interesting myths is Hávamál, or The Words of the High One. It has been subjected to almost more discussion than any other poem of the Edda, but all the ingenuity of critics and scholars has not cleared it from mystery and confusion. It has served rather to show how superficial and fragmentary is our knowledge of the history, the myths, and the soul-life of the early Germanic races. For although this poem, with its wisdom of yesterday and to-morrow, myths which are purely Scandinavian, ideas which can only be Christian, may belong to different periods, it seems to be archaic in the main. The same half obsolete words occur in the various parts, and the teaching is traditional, proverbial, such as might have been handed down by word of mouth. Moreover, Odin or Woden appears, not as the War-father of the Skalds, but in his more universal character as the god of culture. As such he was best known to all the Germanic tribes and to the Romans, who identified him with their god Mercury—Wednesday or Woden’s day corresponding with “dies Mercurii.”",
+      "The varying metre and style of the poem, its discrepancies, and abrupt changes of subject prove it to be a collection of once separate fragments. Attempts have been made to distinguish between these, but there are only three well-marked divisions: 1 (st. 1–108), the Guest-rules, in which are included ethical laws and Odin’s love adventures; 2 (st. 108–136), the Counselling of Stray Singer; 3, Odin’s quest after the runes. Parts II. and III. are linked together by the entrance of Stray Singer into both, and all the three by a poetical fiction in which it is assumed that Odin, the High One, is speaker throughout, and that the precepts are given with divine authority. It is, indeed, in the person of Odin himself that a real unity can be claimed for the poem. It would seem that its final author, who was more teacher than poet, possibly a Christian monk with a taste for antiquarian knowledge, had a mind not merely to collect the wise sayings of heathen lore, but to show forth Odin, the heathen god, in a higher and more spiritual aspect than that of the War-father. He had none of the poetic imagination of the author of Grimnismál, to picture in rainbow strophes the manifold nature of the god. In a loose and inartistic way he has associated traditional sayings and mythical stories, freely admitting the later and more Christian-seeming ideas to a place beside the old. He has not, however, altogether failed in his aim. For notwithstanding the signs of Christian influence, which have caused the poem to be rent in pieces by criticism and held as a haphazard collection of fragments new and old, Odin reveals himself still a heathen, and emerges from a web of heathen thought steeped in the magic of old charms and runes. In the whole teaching of the poem, which is filled with sober beauty and wisdom, there is no creed save that of humanity.",
+      "In Part I. Odin comes as guest to a hall, and, it is assumed, gives friendly counsel to those assembled within. In his character of Wind-wanderer he often passes thus unrecognised through all the worlds. With Loki and Hönir he is often found adventuring in Giant-land, and comes to the dwellings of men calling himself “Gest.” The Sagas tell how he visited many kings and rulers of Norway under this title. To the Christian king Olaf the Holy he was an object of terror and hate, as the dread heathen god of enchantments who still lived and could be exorcised only by the more potent spell of the mass-book.",
+      "“Far have I fared, much have I ventured,” said Odin, and it was thus as wanderer, beggar, guest, that he learned the ways of the world and the hearts of men. Laws of love, friendship, and war are expressed, often with epigrammatic humour, sometimes with a tender, half-pitying knowledge of life. The first Part, and the advice given to Stray Singer in the second, are full of sayings and maxims which agree almost word for word with the wisdom of Solomon or other ethical teachers, for they are of the nature of those simple truths which take up their abode with mankind so soon as he has learned humanity and fellowship.",
+      "But, unlike the teaching of the Eastern prophet, there is nothing of religious duty, no aspiring after an ideal of perfection. The sober precepts of common sense are never interrupted by sudden upward soarings and yearnings of passion. The wisdom of Odin, in this Part, is the wisdom drawn from experience.",
+      "Historically, the poem is of immense value. We are taken far back into real life, and meet people no longer in a world of myth and speculation, but on the firm ground of daily existence. Customs, manners, social duties, and relations are brought before us, corresponding closely sometimes with what Tacitus wrote in the Germania about the race in the first century, and it is seen from his descriptions that sts. 11, 17, 41, allude to what was especially characteristic of the old Germans. St. 155 also refers to a curious practice mentioned by him. The German warriors advanced to meet their foes, like the giant Hrym (p. 293), with shields lifted to the level of their lips as a sounding board for their song. They sung gently at first, letting the sound swell out until it became like the roar of the sea, inspiring terror and rousing their own courage. Other customs are typically Northern. The word for court mentioned in st. 61 is þing, a name for the great assembly or parliament of the Norsemen, which was most democratic in character. Here were settled the laws of the land, and private cases were tried with no lack of ceremony and red tape, though matters frequently ended in a duel or a free fight between the two parties.",
+      "In st. 84 we come to the love quests of Odin, in which the High One has descended from his height, and laid all dignity aside. His love is not even the idealised love of the mediæval knight errant, but like that of Zeus, the pastime of the god. There may once have been some underlying motive in these tales of Odin and his giant wives, explaining his conduct as that of some fickle power of nature, but here he figures only as the favourite of the skalds, the love adventurer, who knew as well as any the chances and mischances of love. We may imagine that our author selected one of these skaldic poems which contained the famous story of how Odin won the art of poesy for men by making love to the giantess Gunnlod, but unfortunately for the dignity of the god, he included also the other episode with Billing’s daughter. But here, too, he may be intending to record one of the most important incidents in Eddic mythology, which led to the birth of Vali, Baldr’s avenger. We have allusion in the Edda (pp. 159, 243) to Odin’s courtship of Rind. Saxo Grammaticus tells more fully of his ardent wooing in a story which so closely resembles the above as to suggest that Billing’s nameless daughter is Rind, although the one is seemingly of dwarf Rind, the other, according to Saxo, a giantess.* [* Mr. A. F. Major has pointed out that this theory of Rydberg’s has some foundation.] The tale of this crafty maiden, who thrice outwitted Odin, is here told in delicately suggestive scenes, enlivened by amused disappointment or passionate regret, according as we choose to regard it.",
+      "For the explanation of the other story Snorri’s help is required, although, as usual, we find a myth so disguised by later additions that any interpretation is doubtful. In the peace treaty between Æsir and Wanes the gods created a wise being called Kvasir, who was slain by certain dwarfs, and from whose blood was brewed the mead of poetic inspiration called Soul-stirrer. This passed into the hands of Suttung, a giant of the underworld, who gave it into the care of his daughter Gunnlod to guard deep down in the earth. Odin, in the character of Bale-worker, hired himself to Suttung’s brother, and was promised the mead as his wage. He must fetch it, however, for himself, and after boring his way through the rock with Rati, the awl, he gained admittance to Gunnlod. Three nights he lay with her, and three draughts she gave him of the mead, in which he drank the whole. Then, disguised as an eagle, he bore it safely to Asgarth, despite the giant who followed so hard after him that a few drops of the precious liquid were spilt, and thenceforth deemed worthy only for the makers of bad poetry. Snorri does not finish the story, nor tell how the Frost-giants came storming to Asgarth knowing that Bale-worker was there who had stolen the mead. It was thus that poesy was won for gods and men, and was given the name so often used by skalds, “Odin’s craft” or “Odin’s drink;” and thus, as ever, a great power is first found in possession of the Jötuns, and must be won by the gods before it becomes serviceable to man. In Soul-stirrer we meet with the most primitive ideas: a drink producing a divine madness is found among many peoples, and familiar is the notion that intellectual or spiritual powers can be gained by drinking the blood of their owners.",
+      "Odin’s discourse is now broken off by the writer of Part II., who states that while listening in the most sacred spot, the Well of Weird, he was able to see and hear what went on in the world of men and in the High One’s hall, where Odin was giving instruction to a mythical poet called Loddfafnir or Stray Singer. But the Well of Weird is the fount of Wisdom, known to all poets and seers, a secret place of communion with the divine, where all the strands of life—present, past, and future—are revealed, and the writer is merely claiming divine authority for his words by the use of mythological language. He describes inspired moments when things hidden to others were made known to him. The counsel to Stray Singer is of much the same character as the last set of maxims, though in expression they seem less archaic. Especially when compared with strophes such as 80–82, 84, 86, they sound more like skaldic verses than the saws of old time, which are again heard in the charms of st. 136.",
+      "Very different in tone is the solemn opening of Part III. In the midst of half-humorous, half-serious words of warning and advice, a recital of love tales and charms, we come suddenly upon this awful and mysterious scene of a god offering himself in sacrifice upon the World Tree in order to attain the maturity of his wisdom and power.",
+      "The whole passage is full of mystery, which we have not attempted to elucidate by rearrangement or ingenious translations. Nor is this the place to discuss the vexed question as to whether (with all the earlier authorities) in some old and mystic legend we are entering the very sanctuary of heathendom, or whether (with Bugge, Meyer, Golther) it is merely a scene borrowed from the Christian sacrifice, where Tree and spear must be identified with cross and lance. There is no other record of the deed in Northern mythology except an old song from the Shetland Isles, quoted by Bugge in confirmation of his own theory; whether it is genuinely archaic we cannot say:—",
+      "Nine days he hang pa da rutless tree,\nFor ill wis da folk, in gud wis he.\nA bludy maet wis in his side,\nMade wi a lance ’at wid na hide.\nNine lang nichts in da nippin rime\nHang he dare wi’ his neked limb.\nSome dey leuch,\nBitt idders gret.",
+      "[* On the discovery of this song, see article by Dr. Karl Blind, Saga Book, vol. i., p. 166.]",
+      "This, without doubt, is a description of the crucifixion, but leads to no conclusion as to which of the two has borrowed its details from the other. The sacrifice depicted resembles in many points the human sacrifices that were offered to Odin. In this, if we may take that of King Vikar described in Gautreks S., c. 7, as typical, the victim was hung on the branch of a tree and stabbed with a spear, which is as intimately associated with Odin as the hammer with Thor.* [* See “Cult of Odin,” by H. M. Chadwick.]",
+      "There will be better hope of an explanation of this passage, or at least of more fruitful result, when the discussion no longer centres around the exact meaning of Yggdrasil, and of the “windy tree.”",
+      "The labours of research will then perhaps be given to finding the origin of a strange and world-wide legend, without which no mythology seems complete. This legend, in outline, is of a god—call him Odin, Baldr, Osiris, Ishtar, Adonis—who must be sacrificed or voluntarily die in order that he may rise again in fulness of power, or even give place to some new god. Sometimes it is clear that he typifies the beneficent powers of nature, whether as the sun or the spring or summer fruitfulness; but occasionally, as here, his significance is more doubtful. When our knowledge of comparative mythology is extended, and when all these legends have been arranged in due order, beginning with the early superstitious rite of savages, ending with the reinterpreted idea of philosophy, some rightful place will then be claimed for the myths of Baldr and of Odin.",
+      "The sacrifice of the god was made for the sake of attaining the Runes. By this word is usually understood the letters of the old Germanic alphabet, but its earliest meaning must have been something softly spoken, whispered, or “rounded” in the ear; it was especially used for those metrical charms which preserved from all danger whosoever whispered or chanted them. As civilisation advanced and the art of writing was learned, these charms were inscribed in characters cut in stone or wood, and thus seemed to lend to the characters themselves a magic power. The transmission of thought by writing must have seemed strange and supernatural to the uninitiated, and the name of runes was soon applied to letters of the alphabet.",
+      "Among many nations of the past there has been a lawful and unlawful use of the supernatural, a distinction between “white magic” and “black magic.” To the latter class belonged the evil spells which one man wrought for the destruction of another (st. 150). Such practice of magic was the unpardonable sin in the old ethical code of the Germans, and was punished by burning. According to Saxo, Odin himself was banished for a while from Asgarth because he won Rind, his giant wife, by magic craft. But the use of supernatural power was permitted in prayer, or in the divine rites performed by priests; and in this passage runes also seem to have been a lawful agent through which a power above nature could be compelled and used by the individual. Kauffmann suggests that runes of this kind were mystic names for objects which expressed their essence and being, and which gave control over nature to the initiated.",
+      "In strophes 138, 139, are recorded Odin’s attainment of three kinds of wisdom upon which he grew and throve: 1, the runes; 2, Mimir’s wisdom, for which he pledged his eye; 3, Soul-stirrer, the mead of song. With regard to the last it is clear that we have here some variant and perhaps older myth than that of 103–108. A passage in the heroic poem of Sigrdrifumál, although it cannot be fully explained, throws suggestive lights on the subject, and shows the intimate connection of the threefold wisdom and the purpose of Odin’s sacrifice. With the help of moisture from Hoddrofnir—that is, a draught from Mimir’s well—Odin is said to have read, graved, and thought out the runes. Then they were cut off and mingled with Soul-stirrer, or the gift of song, and “sent on far ways, where they are found with the gods, and found with the elves, some with Wanes, and some with men.” In the different accounts there seems to be one fundamental idea. By self-sacrifice and toil Odin drew a shapeless and unordered knowledge from nature upon which he grew and throve, and then gave it back through the medium of his divinity interpreted and rendered serviceable to all beings. It is unlikely that the earliest thinkers ever arrived at a defined notion of this kind, but they uttered in the language of fairy tale their belief that the gods were saving, ordering powers who stood between them and nature.",
+      "With the spells which begin in st. 145 there is change of tone and style, suggesting that they belong to a once separate poem. St. 158, where Odin can hardly be the speaker, seems to confirm this view. The second poem was added to supply the “nine mighty rune-songs” alluded to in st. 139, although eighteen are thus given. The songs mentioned below, whose words are unknown, must have been such as those sung by Gróa to Day-spring (p. 159), or like the old Merseburger Spruche, which is found in a German MS. of the tenth century. In this Odin or Wodan heals the foot of Baldr’s foal, singing:—",
+      "Bone to bone,  blood to blood,\nlimb to limb as if they were limed.",
+      "St. 158 seems the utterance of the poet himself, if Müllenhoff’s explanation is correct, that Folk-stirrer is the dwarf who day by day is surprised and vanquished by the dawn, and who in some wondrous song of praise announces the conquering powers of light and life. The poet himself claims knowledge of this mystic song to give dignity to his own.",
+      "The reappearance of Stray Singer in st. 162 is a clumsy device of the author to unite the different parts, and st. 164 an epilogue such as those with which skalds were wont to end their recitals."
+    ]
+  }
 }

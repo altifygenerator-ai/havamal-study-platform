@@ -13,7 +13,8 @@ let failed = false;
 const seenVerified = new Set();
 const sourceChecks = {
   "bellows-1923": { count: 165, notes: 61, digest: "7054b34e3b9f81a847aecaaa5d44233f2fa1f84ee3532c7b97de81d82b871ebb" },
-  "bray-1908": { count: 164, notes: 0, digest: "b1d437e168f3e51472a7e7d1ec0a8d5cc955eb86ce5af76b6a4cab13a8cb6e8b" },
+  "bray-1908": { count: 164, notes: 47, bilingual: true, commentaryDigest: "10bf45005fb8d5c3fc40f6a92f04f40491b31934ea8685e17d55f71906caf8a6", digest: "1ba602756bf7f34f05870b55df147bb27c52d3e733e676248eb8dfae388b90ec" },
+  "bugge-1867": { count: 164, notes: 0, markedExpansions: true, digest: "2a9691e289af88cdede48bc1e67a4df1f7be3f05cf9fc1f3c9eb751cc291d2d2" },
   "pettit-2023": { count: 164, notes: 255, bilingual: true, digest: "53a927f02220ed09dac59165a1a5bc95376c73ba3566a2180a3489fde4ccc65b" },
   "thorpe-1866": { count: 166, notes: 14, digest: "93dc453b91a26e25195417bf4a730a95dd3e93c12b121eb9048026dc96550f75" },
 };
@@ -35,10 +36,10 @@ for (const location of locations) {
       const checks = sourceChecks[source.edition.slug];
       const numbers = source.passages.map(p => Number(p.source_stanza_number));
       const covered = new Set(source.passages.flatMap(p => p.canonical_span ?? [p.canonical_slug]));
-      const digest = checksum(source.passages.map(p => [p.source_stanza_number, p.text_lines, p.source_page, p.footnotes, ...(checks?.bilingual ? [p.old_norse_lines] : [])]));
+      const digest = checksum(source.passages.map(p => [p.source_stanza_number, p.text_lines, p.source_page, p.footnotes, ...(checks?.bilingual ? [p.old_norse_lines] : []), ...(checks?.markedExpansions ? [p.text_italic_spans] : [])]));
       const notes = source.passages.reduce((sum, p) => sum + p.footnotes.length, 0);
       if (!checks || published !== checks.count || numbers.some((n, i) => n !== i + 1) ||
-          covered.size !== 165 || (checks.bilingual && source.passages.some(p => !p.old_norse_source_reference || !p.old_norse_lines?.length || p.old_norse_lines.some(l => l.includes("�")))) || notes !== checks.notes || digest !== checks.digest ||
+          covered.size !== 165 || (checks.commentaryDigest && checksum(source.editorial_commentary) !== checks.commentaryDigest) || (checks.markedExpansions && source.passages.some(p => !Array.isArray(p.text_italic_spans) || p.text_italic_spans.length !== p.text_lines.length || p.text_italic_spans.some((spans, i) => spans.some(([a, b], j) => a < 0 || b <= a || b > p.text_lines[i].length || (j > 0 && a < spans[j-1][1]))))) || (checks.bilingual && source.passages.some(p => !p.old_norse_source_reference || !p.old_norse_lines?.length || p.old_norse_lines.some(l => l.includes("�")))) || notes !== checks.notes || digest !== checks.digest ||
           source.passages.some(p => !p.source_page || !p.text_lines.length || p.alignment_confidence === "uncertain")) {
         console.error("Source integrity check failed for " + source.edition.slug);
         failed = true;

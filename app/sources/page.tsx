@@ -43,7 +43,7 @@ export default async function Page() {
           <h1>Text sources and editions</h1>
         </div>
         <p>
-          The sources below identify the printing or digital transcription used for each translation. Text is published only when the edition and transcription are established.
+          The sources below identify the printing or digital transcription used for each edition. Text is published only when the edition and transcription are established.
         </p>
       </header>
 
@@ -73,10 +73,10 @@ export default async function Page() {
                     </Link>
                     <small>{edition.publicationYear}</small>
                   </td>
-                  <td>{stanzaCount ? `${stanzaCount} stanzas${edition.slug === "bray-1908" ? " (English)" : ""}` : "Not included"}</td>
+                  <td>{stanzaCount ? `${stanzaCount} stanzas${edition.language === "Old Norse" ? " (Old Norse)" : edition.slug === "bray-1908" || edition.slug === "pettit-2023" ? " (both languages)" : ""}` : "Not included"}</td>
                   <td>
                     {manifest
-                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : edition.slug === "bray-1908" && stanzaCount ? "English checked against 1908 print OCR; discrepancies checked on page images. Notes and Old Norse pending." : verificationLabels[manifest.acquisitionStatus]
+                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : edition.slug === "bray-1908" && stanzaCount ? "English, Old Norse and printed notes collated with 1908 scan; historical introduction included." : edition.slug === "bugge-1867" && stanzaCount ? "Digital text compared line-by-line with two 1867 scans; full typographic and apparatus review pending." : verificationLabels[manifest.acquisitionStatus]
                       : "Edition overview"}
                   </td>
                   <td>{edition.licenseName}</td>
@@ -96,7 +96,8 @@ export default async function Page() {
 
       <section className="manuscript-note">
         <h2>Manuscript and edited Old Norse</h2>
-        <p>The main surviving medieval witness to Hávamál is the Codex Regius of the Poetic Edda (GKS 2365 4to). The Old Norse text presented here follows Edward Pettit’s normalized edition, not a literal transcription of the manuscript.</p>
+        <p>The main surviving medieval witness to Hávamál is the Codex Regius of the Poetic Edda (GKS 2365 4to). The archive presents Bugge’s manuscript-based 1867 edition, Bray’s 1908 edited Old Norse and Pettit’s modern normalized text. Each is kept distinct from the manuscript itself.</p>
+        <p><Link href="/havamal/old-norse">Read and compare the Old Norse editions →</Link></p>
         <p><a href="https://handrit.is/manuscript/view/is/GKS04-2365/0#mode/2up">Codex Regius manuscript facsimile (Handrit.is)</a></p>
         <p><a href="https://eae.ku.dk/q?p=eae">Electronic edition of the Eddic poems (University of Copenhagen)</a></p>
       </section>

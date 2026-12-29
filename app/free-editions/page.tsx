@@ -18,6 +18,7 @@ const sourceNotes: Record<string, string> = {
     "Project Gutenberg provides Thorpe’s public-domain Edda, including the Hávamál, in free ebook and text formats.",
   "bray-1908":
     "Internet Archive hosts a scan of Bray’s 1908 public-domain edition. Download formats, including scan-derived PDF options, are provided by Internet Archive.",
+  "bugge-1867": "Read Bugge’s public-domain Old Norse text online and consult the original 1867 scan.",
   "hollander-1928":
     "The archive records the original 1928 Hollander edition as public domain in the United States. Use the edition page below for source and rights details.",
   "pettit-2023":
@@ -28,6 +29,7 @@ const slugs = [
   "bellows-1923",
   "thorpe-1866",
   "bray-1908",
+  "bugge-1867",
   "hollander-1928",
   "pettit-2023",
 ];

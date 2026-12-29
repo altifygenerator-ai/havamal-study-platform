@@ -39,7 +39,7 @@ export async function generateMetadata({
   const metadataOnly = edition.licenseStatus === "permission_required";
 
   return createMetadata({
-    title: `${name} Hávamál Translation (${edition.publicationYear})`,
+    title: edition.language === "Old Norse" ? `${name} Hávamál Old Norse Text (${edition.publicationYear})` : `${name} Hávamál Translation (${edition.publicationYear})`,
     description: metadataOnly
       ? `Bibliographic information for ${name}’s ${edition.publicationYear} Hávamál edition, with publication and source details. Copyrighted text is not reproduced here.`
       : `Read about ${name}’s ${edition.publicationYear} Hávamál edition, including publication details, source information and license terms${stanzaCount ? `, with ${stanzaCount} stanzas to read` : ""}.`,
@@ -91,8 +91,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <dl className="data-list">
             <dt>Work</dt>
             <dd>{edition.workTitle}</dd>
-            <dt>Translator</dt>
-            <dd>{edition.translator || "Not listed"}</dd>
+            {edition.translator ? <><dt>Translator</dt><dd>{edition.translator}</dd></> : null}
             {edition.editor ? (
               <>
                 <dt>Editor</dt>
@@ -138,6 +137,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </div>
 
       {edition.sourceNotes ? <p className="manuscript-note">{edition.sourceNotes}</p> : null}
+      {source?.editorial_commentary ? <p><a href="#commentary">Read the editor’s original introduction to Hávamál →</a></p> : null}
       <h2 className="rule-heading">Stanzas in this edition</h2>
       {passages.length ? (
         <div className="passage-index">
@@ -192,6 +192,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       ) : (
         <div className="empty-state">The full text of this edition is not available here.</div>
       )}
+      {source?.editorial_commentary ? (
+        <section id="commentary" className="manuscript-note">
+          <h2>{source.editorial_commentary.title}</h2>
+          <p><strong>Olive Bray, 1908 · Introduction, pp. {source.editorial_commentary.source_page}</strong></p>
+          <p>This is Bray’s historical commentary, not part of the poem. Its interpretations and terminology reflect scholarship of her time and are not necessarily accepted today. <a href={source.editorial_commentary.source_reference}>Read the original printing.</a></p>
+          {source.editorial_commentary.paragraphs.map((paragraph, index) => <p key={index} style={{whiteSpace: "pre-line"}}>{paragraph}</p>)}
+        </section>
+      ) : null}
     </div>
   );
 }
