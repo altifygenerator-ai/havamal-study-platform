@@ -73,10 +73,10 @@ export default async function Page() {
                     </Link>
                     <small>{edition.publicationYear}</small>
                   </td>
-                  <td>{stanzaCount ? `${stanzaCount} stanzas` : "Not included"}</td>
+                  <td>{stanzaCount ? `${stanzaCount} stanzas${edition.slug === "bray-1908" ? " (English)" : ""}` : "Not included"}</td>
                   <td>
                     {manifest
-                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : verificationLabels[manifest.acquisitionStatus]
+                      ? edition.slug === "pettit-2023" && stanzaCount ? "Publisher HTML checked against publisher PDF (both languages)" : edition.slug === "bray-1908" && stanzaCount ? "English checked against 1908 print OCR; discrepancies checked on page images. Notes and Old Norse pending." : verificationLabels[manifest.acquisitionStatus]
                       : "Edition overview"}
                   </td>
                   <td>{edition.licenseName}</td>
