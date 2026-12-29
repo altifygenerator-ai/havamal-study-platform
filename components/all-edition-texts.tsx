@@ -17,7 +17,7 @@ export function AllEditionTexts({
   return (
     <details className="all-edition-details">
       <summary>
-        {excludeEditionSlug ? "View other translations" : "View all translations together"}
+        {excludeEditionSlug ? "View other editions" : "View all editions together"}
         <span>{editions.length} editions</span>
       </summary>
       <section aria-labelledby="other-translations-heading">
